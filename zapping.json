@@ -1,167 +1,6 @@
 {
-  "generated": "2026-11-29T08:33:10+00:00",
+  "generated": "2026-11-29T17:37:29+00:00",
   "items": [
-    {
-      "title": "Louletano x UD Oliveirense - 29/11 11:00 - Canal11",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Louletano x UD Oliveirense - 29/11 11:00 - Canal11",
-      "pubDate": "Sun, 29 Nov 2026 11:00:00",
-      "guid": ""
-    },
-    {
-      "title": "FC Penafiel x Benfica - 29/11 11:00 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "FC Penafiel x Benfica - 29/11 11:00 - SportTV 1",
-      "pubDate": "Sun, 29 Nov 2026 11:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Udinese x Fiorentina - 29/11 11:30 - SportTV 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Udinese x Fiorentina - 29/11 11:30 - SportTV 2",
-      "pubDate": "Sun, 29 Nov 2026 11:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Francisco Franco (Basket Feminino) x Sporting (Basket Feminino) - 29/11 11:30 - DAZN 3",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Francisco Franco (Basket Feminino) x Sporting (Basket Feminino) - 29/11 11:30 - DAZN 3",
-      "pubDate": "Sun, 29 Nov 2026 11:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Everton x Liverpool - 29/11 12:00 - DAZN 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Everton x Liverpool - 29/11 12:00 - DAZN 1",
-      "pubDate": "Sun, 29 Nov 2026 12:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Swansea City x Cardiff City - 29/11 12:00 - SportTV 3",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Swansea City x Cardiff City - 29/11 12:00 - SportTV 3",
-      "pubDate": "Sun, 29 Nov 2026 12:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Eintracht Braunschweig x Wolfsburg - 29/11 12:30 - DAZN 4",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Eintracht Braunschweig x Wolfsburg - 29/11 12:30 - DAZN 4",
-      "pubDate": "Sun, 29 Nov 2026 12:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Valencia CF x Osasuna - 29/11 13:00 - DAZN 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Valencia CF x Osasuna - 29/11 13:00 - DAZN 2",
-      "pubDate": "Sun, 29 Nov 2026 13:00:00",
-      "guid": ""
-    },
-    {
-      "title": "FC Felgueiras x FC Porto - 29/11 14:00 - SportTV +",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "FC Felgueiras x FC Porto - 29/11 14:00 - SportTV +",
-      "pubDate": "Sun, 29 Nov 2026 14:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Auxerre x Marseille - 29/11 14:00 - SportTV 3",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Auxerre x Marseille - 29/11 14:00 - SportTV 3",
-      "pubDate": "Sun, 29 Nov 2026 14:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Sassuolo x Napoli - 29/11 14:00 - SportTV 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Sassuolo x Napoli - 29/11 14:00 - SportTV 2",
-      "pubDate": "Sun, 29 Nov 2026 14:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Sunderland x Tottenham - 29/11 14:05 - DAZN 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Sunderland x Tottenham - 29/11 14:05 - DAZN 1",
-      "pubDate": "Sun, 29 Nov 2026 14:05:00",
-      "guid": ""
-    },
-    {
-      "title": "Brighton  Hove Albion x Newcastle - 29/11 14:05 - DAZN 4",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Brighton  Hove Albion x Newcastle - 29/11 14:05 - DAZN 4",
-      "pubDate": "Sun, 29 Nov 2026 14:05:00",
-      "guid": ""
-    },
-    {
-      "title": "1º Maio Benguela x Interclube - 29/11 14:30 - ABola TV",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "1º Maio Benguela x Interclube - 29/11 14:30 - ABola TV",
-      "pubDate": "Sun, 29 Nov 2026 14:30:00",
-      "guid": ""
-    },
-    {
-      "title": "S. João Ver x Leça FC - 29/11 15:00 - C11 Stream",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "S. João Ver x Leça FC - 29/11 15:00 - C11 Stream",
-      "pubDate": "Sun, 29 Nov 2026 15:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Vitória SC (B) x USC Paredes - 29/11 15:00 - Canal11",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Vitória SC (B) x USC Paredes - 29/11 15:00 - Canal11",
-      "pubDate": "Sun, 29 Nov 2026 15:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Caldas SC x Belenenses - 29/11 15:00 - C11 Stream",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Caldas SC x Belenenses - 29/11 15:00 - C11 Stream",
-      "pubDate": "Sun, 29 Nov 2026 15:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Vitória Sernache x CD Mafra - 29/11 15:00 - C11 Stream",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Vitória Sernache x CD Mafra - 29/11 15:00 - C11 Stream",
-      "pubDate": "Sun, 29 Nov 2026 15:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Vianense x Fafe - 29/11 15:00 - C11 Stream",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Vianense x Fafe - 29/11 15:00 - C11 Stream",
-      "pubDate": "Sun, 29 Nov 2026 15:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Atlético CP x Lusitano GC - 29/11 15:00 - C11 Stream",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Atlético CP x Lusitano GC - 29/11 15:00 - C11 Stream",
-      "pubDate": "Sun, 29 Nov 2026 15:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Hearts x Celtic - 29/11 15:00 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Hearts x Celtic - 29/11 15:00 - SportTV 1",
-      "pubDate": "Sun, 29 Nov 2026 15:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Deportivo x Barcelona - 29/11 15:15 - DAZN 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Deportivo x Barcelona - 29/11 15:15 - DAZN 2",
-      "pubDate": "Sun, 29 Nov 2026 15:15:00",
-      "guid": ""
-    },
-    {
-      "title": "Geórgia (Basket) x Portugal (Basket) - 29/11 15:30 - RTP2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Geórgia (Basket) x Portugal (Basket) - 29/11 15:30 - RTP2",
-      "pubDate": "Sun, 29 Nov 2026 15:30:00",
-      "guid": ""
-    },
     {
       "title": "U. Santarém x SC Covilhã - 29/11 16:00 - C11 Stream",
       "link": "http://www.zerozero.pt/zapping",
@@ -321,6 +160,62 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Boca Juniors x Gimnasia - 29/11 23:30 - SportTV 2",
       "pubDate": "Sun, 29 Nov 2026 23:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Golden State Warriors (Basket) x LA Clippers (Basket) - 30/11 01:30 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Golden State Warriors (Basket) x LA Clippers (Basket) - 30/11 01:30 - SportTV 1",
+      "pubDate": "Mon, 30 Nov 2026 01:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Goztepe SK x Trabzonspor - 30/11 16:00 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Goztepe SK x Trabzonspor - 30/11 16:00 - SportTV 1",
+      "pubDate": "Mon, 30 Nov 2026 16:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Lecce x Atalanta - 30/11 17:30 - SportTV 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Lecce x Atalanta - 30/11 17:30 - SportTV 2",
+      "pubDate": "Mon, 30 Nov 2026 17:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Académica OAF x Torreense - 30/11 18:00 - SportTV +",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Académica OAF x Torreense - 30/11 18:00 - SportTV +",
+      "pubDate": "Mon, 30 Nov 2026 18:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Besiktas x Galatasaray - 30/11 18:00 - SportTV 3",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Besiktas x Galatasaray - 30/11 18:00 - SportTV 3",
+      "pubDate": "Mon, 30 Nov 2026 18:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Nashville Predators (Hóquei no Gelo  Seniores) x Ottawa Senators (Hóquei no Gelo  Seniores) - 30/11 18:00 - SportTV 4",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Nashville Predators (Hóquei no Gelo  Seniores) x Ottawa Senators (Hóquei no Gelo  Seniores) - 30/11 18:00 - SportTV 4",
+      "pubDate": "Mon, 30 Nov 2026 18:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Real Oviedo x Celta de Vigo - 30/11 19:30 - DAZN 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Real Oviedo x Celta de Vigo - 30/11 19:30 - DAZN 2",
+      "pubDate": "Mon, 30 Nov 2026 19:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Cagliari x AC Milan - 30/11 19:45 - SportTV 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Cagliari x AC Milan - 30/11 19:45 - SportTV 2",
+      "pubDate": "Mon, 30 Nov 2026 19:45:00",
       "guid": ""
     }
   ]

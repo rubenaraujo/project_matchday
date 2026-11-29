@@ -1,20 +1,6 @@
 {
-  "generated": "2026-11-29T00:22:42+00:00",
+  "generated": "2026-11-29T08:33:10+00:00",
   "items": [
-    {
-      "title": "Instituto x River Plate - 29/11 01:00 - SportTV 4",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Instituto x River Plate - 29/11 01:00 - SportTV 4",
-      "pubDate": "Sun, 29 Nov 2026 01:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Houston Rockets (Basket) x Philadelphia 76ers (Basket) - 29/11 01:30 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Houston Rockets (Basket) x Philadelphia 76ers (Basket) - 29/11 01:30 - SportTV 1",
-      "pubDate": "Sun, 29 Nov 2026 01:30:00",
-      "guid": ""
-    },
     {
       "title": "Louletano x UD Oliveirense - 29/11 11:00 - Canal11",
       "link": "http://www.zerozero.pt/zapping",
@@ -275,13 +261,6 @@
       "guid": ""
     },
     {
-      "title": "Benfica (Hóquei) x UD Oliveirense (Hóquei) - 29/11 19:00 - FPP TV",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Benfica (Hóquei) x UD Oliveirense (Hóquei) - 29/11 19:00 - FPP TV",
-      "pubDate": "Sun, 29 Nov 2026 19:00:00",
-      "guid": ""
-    },
-    {
       "title": "Como 1907 x Juventus - 29/11 19:45 - SportTV 3",
       "link": "http://www.zerozero.pt/zapping",
       "description": "Como 1907 x Juventus - 29/11 19:45 - SportTV 3",
@@ -300,6 +279,48 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Real Sociedad x Sevilla FC - 29/11 20:00 - DAZN 2",
       "pubDate": "Sun, 29 Nov 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Rosario Central x Barracas Central - 29/11 20:00 - SportTV 5",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Rosario Central x Barracas Central - 29/11 20:00 - SportTV 5",
+      "pubDate": "Sun, 29 Nov 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "FC Porto x Sporting - 29/11 20:30 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "FC Porto x Sporting - 29/11 20:30 - SportTV 1",
+      "pubDate": "Sun, 29 Nov 2026 20:30:00",
+      "guid": ""
+    },
+    {
+      "title": "San Antonio Spurs (Basket) x Boston Celtics (Basket) - 29/11 21:00 - SportTV 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "San Antonio Spurs (Basket) x Boston Celtics (Basket) - 29/11 21:00 - SportTV 2",
+      "pubDate": "Sun, 29 Nov 2026 21:00:00",
+      "guid": ""
+    },
+    {
+      "title": "San Francisco 49ers (Fut. Americano) x Seattle Seahawks (Fut. Americano) - 29/11 21:25 - DAZN 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "San Francisco 49ers (Fut. Americano) x Seattle Seahawks (Fut. Americano) - 29/11 21:25 - DAZN 1",
+      "pubDate": "Sun, 29 Nov 2026 21:25:00",
+      "guid": ""
+    },
+    {
+      "title": "Atlético Mineiro x Vasco - 29/11 22:30 - Canal11",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Atlético Mineiro x Vasco - 29/11 22:30 - Canal11",
+      "pubDate": "Sun, 29 Nov 2026 22:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Boca Juniors x Gimnasia - 29/11 23:30 - SportTV 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Boca Juniors x Gimnasia - 29/11 23:30 - SportTV 2",
+      "pubDate": "Sun, 29 Nov 2026 23:30:00",
       "guid": ""
     }
   ]

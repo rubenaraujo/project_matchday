@@ -1,34 +1,6 @@
 {
-  "generated": "2026-11-29T23:55:24+00:00",
+  "generated": "2026-11-30T07:50:04+00:00",
   "items": [
-    {
-      "title": "San Francisco 49ers (Fut. Americano) x Seattle Seahawks (Fut. Americano) - 29/11 21:25 - DAZN 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "San Francisco 49ers (Fut. Americano) x Seattle Seahawks (Fut. Americano) - 29/11 21:25 - DAZN 1",
-      "pubDate": "Sun, 29 Nov 2026 21:25:00",
-      "guid": ""
-    },
-    {
-      "title": "Atlético Mineiro x Vasco - 29/11 22:30 - Canal11",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Atlético Mineiro x Vasco - 29/11 22:30 - Canal11",
-      "pubDate": "Sun, 29 Nov 2026 22:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Boca Juniors x Gimnasia - 29/11 23:30 - SportTV 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Boca Juniors x Gimnasia - 29/11 23:30 - SportTV 2",
-      "pubDate": "Sun, 29 Nov 2026 23:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Golden State Warriors (Basket) x LA Clippers (Basket) - 30/11 01:30 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Golden State Warriors (Basket) x LA Clippers (Basket) - 30/11 01:30 - SportTV 1",
-      "pubDate": "Mon, 30 Nov 2026 01:30:00",
-      "guid": ""
-    },
     {
       "title": "Itália (Feminino S23) x Portugal (Feminino S23) - 30/11 13:30 - Canal11",
       "link": "http://www.zerozero.pt/zapping",
@@ -149,9 +121,23 @@
       "guid": ""
     },
     {
+      "title": "Sporting (Jun.B S17) x Real SC (Jun.B S17) - 01/12 11:00 - SportingTv",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Sporting (Jun.B S17) x Real SC (Jun.B S17) - 01/12 11:00 - SportingTv",
+      "pubDate": "Tue, 01 Dec 2026 11:00:00",
+      "guid": ""
+    },
+    {
       "title": "FC Vizela (S23) x SC Braga (S23) - 01/12 15:00 - Canal11",
       "link": "http://www.zerozero.pt/zapping",
       "description": "FC Vizela (S23) x SC Braga (S23) - 01/12 15:00 - Canal11",
+      "pubDate": "Tue, 01 Dec 2026 15:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Sporting (Hóquei) x AD Oeiras (Hóquei) - 01/12 15:00 - SportingTv",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Sporting (Hóquei) x AD Oeiras (Hóquei) - 01/12 15:00 - SportingTv",
       "pubDate": "Tue, 01 Dec 2026 15:00:00",
       "guid": ""
     },
@@ -177,6 +163,20 @@
       "guid": ""
     },
     {
+      "title": "Sporting (Jun.C S15) x Ançã (Jun.C S15) - 01/12 16:00 - SportingTv",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Sporting (Jun.C S15) x Ançã (Jun.C S15) - 01/12 16:00 - SportingTv",
+      "pubDate": "Tue, 01 Dec 2026 16:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Benfica (Jun.B S17) x Estoril Praia (Jun.B S17) - 01/12 16:00 - BTv",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Benfica (Jun.B S17) x Estoril Praia (Jun.B S17) - 01/12 16:00 - BTv",
+      "pubDate": "Tue, 01 Dec 2026 16:00:00",
+      "guid": ""
+    },
+    {
       "title": "Stuttgart x Dynamo Dresden - 01/12 17:00 - DAZN 1",
       "link": "http://www.zerozero.pt/zapping",
       "description": "Stuttgart x Dynamo Dresden - 01/12 17:00 - DAZN 1",
@@ -191,10 +191,31 @@
       "guid": ""
     },
     {
+      "title": "Quinta dos Lombos (Basket Feminino) x GDR André de Resende (Basket Feminino) - 01/12 17:30 - DAZN 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Quinta dos Lombos (Basket Feminino) x GDR André de Resende (Basket Feminino) - 01/12 17:30 - DAZN 2",
+      "pubDate": "Tue, 01 Dec 2026 17:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Benfica (Voleibol) x Leixões (Voleibol) - 01/12 17:30 - BTv",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Benfica (Voleibol) x Leixões (Voleibol) - 01/12 17:30 - BTv",
+      "pubDate": "Tue, 01 Dec 2026 17:30:00",
+      "guid": ""
+    },
+    {
       "title": "Novasemente (Futsal Feminino) x GD Árvore (Futsal Feminino) - 01/12 18:00 - C11 Stream",
       "link": "http://www.zerozero.pt/zapping",
       "description": "Novasemente (Futsal Feminino) x GD Árvore (Futsal Feminino) - 01/12 18:00 - C11 Stream",
       "pubDate": "Tue, 01 Dec 2026 18:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Sporting (Voleibol) x Ala Nun´Álvares (Voleibol) - 01/12 18:30 - SportingTv",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Sporting (Voleibol) x Ala Nun´Álvares (Voleibol) - 01/12 18:30 - SportingTv",
+      "pubDate": "Tue, 01 Dec 2026 18:30:00",
       "guid": ""
     },
     {
@@ -215,6 +236,13 @@
       "title": "Bayern München x Hertha BSC - 01/12 19:45 - DAZN 1",
       "link": "http://www.zerozero.pt/zapping",
       "description": "Bayern München x Hertha BSC - 01/12 19:45 - DAZN 1",
+      "pubDate": "Tue, 01 Dec 2026 19:45:00",
+      "guid": ""
+    },
+    {
+      "title": "Benfica (Andebol) x TT Holstebro (Andebol) - 01/12 19:45 - BTv",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Benfica (Andebol) x TT Holstebro (Andebol) - 01/12 19:45 - BTv",
       "pubDate": "Tue, 01 Dec 2026 19:45:00",
       "guid": ""
     },
@@ -313,6 +341,13 @@
       "title": "UD Leiria x Sporting - 02/12 20:15 - SportTV 1",
       "link": "http://www.zerozero.pt/zapping",
       "description": "UD Leiria x Sporting - 02/12 20:15 - SportTV 1",
+      "pubDate": "Wed, 02 Dec 2026 20:15:00",
+      "guid": ""
+    },
+    {
+      "title": "Newcastle x Manchester United - 02/12 20:15 - DAZN 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Newcastle x Manchester United - 02/12 20:15 - DAZN 2",
       "pubDate": "Wed, 02 Dec 2026 20:15:00",
       "guid": ""
     }

@@ -1,62 +1,6 @@
 {
-  "generated": "2026-11-30T07:50:04+00:00",
+  "generated": "2026-11-30T21:07:29+00:00",
   "items": [
-    {
-      "title": "Itália (Feminino S23) x Portugal (Feminino S23) - 30/11 13:30 - Canal11",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Itália (Feminino S23) x Portugal (Feminino S23) - 30/11 13:30 - Canal11",
-      "pubDate": "Mon, 30 Nov 2026 13:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Benfica (S23) x FC Famalicão (S23) - 30/11 15:30 - Canal11",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Benfica (S23) x FC Famalicão (S23) - 30/11 15:30 - Canal11",
-      "pubDate": "Mon, 30 Nov 2026 15:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Goztepe SK x Trabzonspor - 30/11 16:00 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Goztepe SK x Trabzonspor - 30/11 16:00 - SportTV 1",
-      "pubDate": "Mon, 30 Nov 2026 16:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Lecce x Atalanta - 30/11 17:30 - SportTV 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Lecce x Atalanta - 30/11 17:30 - SportTV 2",
-      "pubDate": "Mon, 30 Nov 2026 17:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Sporting (S23) x Portimonense (S23) - 30/11 17:30 - Canal11",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Sporting (S23) x Portimonense (S23) - 30/11 17:30 - Canal11",
-      "pubDate": "Mon, 30 Nov 2026 17:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Académica OAF x Torreense - 30/11 18:00 - SportTV +",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Académica OAF x Torreense - 30/11 18:00 - SportTV +",
-      "pubDate": "Mon, 30 Nov 2026 18:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Besiktas x Galatasaray - 30/11 18:00 - SportTV 3",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Besiktas x Galatasaray - 30/11 18:00 - SportTV 3",
-      "pubDate": "Mon, 30 Nov 2026 18:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Nashville Predators (Hóquei no Gelo  Seniores) x Ottawa Senators (Hóquei no Gelo  Seniores) - 30/11 18:00 - SportTV 4",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Nashville Predators (Hóquei no Gelo  Seniores) x Ottawa Senators (Hóquei no Gelo  Seniores) - 30/11 18:00 - SportTV 4",
-      "pubDate": "Mon, 30 Nov 2026 18:00:00",
-      "guid": ""
-    },
     {
       "title": "Real Oviedo x Celta de Vigo - 30/11 19:30 - DAZN 2",
       "link": "http://www.zerozero.pt/zapping",
@@ -135,9 +79,9 @@
       "guid": ""
     },
     {
-      "title": "Sporting (Hóquei) x AD Oeiras (Hóquei) - 01/12 15:00 - SportingTv",
+      "title": "Sporting (Hóquei) x AD Oeiras (Hóquei) - 01/12 15:00 - FPP TV",
       "link": "http://www.zerozero.pt/zapping",
-      "description": "Sporting (Hóquei) x AD Oeiras (Hóquei) - 01/12 15:00 - SportingTv",
+      "description": "Sporting (Hóquei) x AD Oeiras (Hóquei) - 01/12 15:00 - FPP TV",
       "pubDate": "Tue, 01 Dec 2026 15:00:00",
       "guid": ""
     },
@@ -349,6 +293,27 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Newcastle x Manchester United - 02/12 20:15 - DAZN 2",
       "pubDate": "Wed, 02 Dec 2026 20:15:00",
+      "guid": ""
+    },
+    {
+      "title": "Brentford x Arsenal - 02/12 20:15 - DAZN 4",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Brentford x Arsenal - 02/12 20:15 - DAZN 4",
+      "pubDate": "Wed, 02 Dec 2026 20:15:00",
+      "guid": ""
+    },
+    {
+      "title": "Barcelona x Atlético de Madrid - 02/12 20:30 - DAZN 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Barcelona x Atlético de Madrid - 02/12 20:30 - DAZN 1",
+      "pubDate": "Wed, 02 Dec 2026 20:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Juventude Pacense (Hóquei) x Benfica (Hóquei) - 02/12 21:00 - DAZN 3",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Juventude Pacense (Hóquei) x Benfica (Hóquei) - 02/12 21:00 - DAZN 3",
+      "pubDate": "Wed, 02 Dec 2026 21:00:00",
       "guid": ""
     }
   ]

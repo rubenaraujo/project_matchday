@@ -1,181 +1,6 @@
 {
-  "generated": "2026-12-01T10:35:26+00:00",
+  "generated": "2026-12-02T08:41:15+00:00",
   "items": [
-    {
-      "title": "FC Porto (Jun.B S17) x Feirense (Jun.B S17) - 01/12 11:00 - PortoCanal",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "FC Porto (Jun.B S17) x Feirense (Jun.B S17) - 01/12 11:00 - PortoCanal",
-      "pubDate": "Tue, 01 Dec 2026 11:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Académico (S23) x Santa Clara (S23) - 01/12 11:00 - Canal11",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Académico (S23) x Santa Clara (S23) - 01/12 11:00 - Canal11",
-      "pubDate": "Tue, 01 Dec 2026 11:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Sporting (Jun.B S17) x Real SC (Jun.B S17) - 01/12 11:00 - SportingTv",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Sporting (Jun.B S17) x Real SC (Jun.B S17) - 01/12 11:00 - SportingTv",
-      "pubDate": "Tue, 01 Dec 2026 11:00:00",
-      "guid": ""
-    },
-    {
-      "title": "SC Braga (Jun.B S17) x Beira-Mar (Jun.B S17) - 01/12 11:00 - NXT",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "SC Braga (Jun.B S17) x Beira-Mar (Jun.B S17) - 01/12 11:00 - NXT",
-      "pubDate": "Tue, 01 Dec 2026 11:00:00",
-      "guid": ""
-    },
-    {
-      "title": "FC Vizela (S23) x SC Braga (S23) - 01/12 15:00 - Canal11",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "FC Vizela (S23) x SC Braga (S23) - 01/12 15:00 - Canal11",
-      "pubDate": "Tue, 01 Dec 2026 15:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Sporting (Hóquei) x AD Oeiras (Hóquei) - 01/12 15:00 - FPP TV",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Sporting (Hóquei) x AD Oeiras (Hóquei) - 01/12 15:00 - FPP TV",
-      "pubDate": "Tue, 01 Dec 2026 15:00:00",
-      "guid": ""
-    },
-    {
-      "title": "FC Porto (Futsal) x Ac. Johnson Januário (Futsal) - 01/12 16:00 - PortoCanal",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "FC Porto (Futsal) x Ac. Johnson Januário (Futsal) - 01/12 16:00 - PortoCanal",
-      "pubDate": "Tue, 01 Dec 2026 16:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Atlético CP (Futsal Feminino) x Santa Luzia (Futsal Feminino) - 01/12 16:00 - C11 Stream",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Atlético CP (Futsal Feminino) x Santa Luzia (Futsal Feminino) - 01/12 16:00 - C11 Stream",
-      "pubDate": "Tue, 01 Dec 2026 16:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Vitória SC (Voleibol) x SC Espinho (Voleibol) - 01/12 16:00 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Vitória SC (Voleibol) x SC Espinho (Voleibol) - 01/12 16:00 - SportTV 1",
-      "pubDate": "Tue, 01 Dec 2026 16:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Sporting (Jun.C S15) x Ançã (Jun.C S15) - 01/12 16:00 - SportingTv",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Sporting (Jun.C S15) x Ançã (Jun.C S15) - 01/12 16:00 - SportingTv",
-      "pubDate": "Tue, 01 Dec 2026 16:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Benfica (Jun.B S17) x Estoril Praia (Jun.B S17) - 01/12 16:00 - BTv",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Benfica (Jun.B S17) x Estoril Praia (Jun.B S17) - 01/12 16:00 - BTv",
-      "pubDate": "Tue, 01 Dec 2026 16:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Stuttgart x Dynamo Dresden - 01/12 17:00 - DAZN 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Stuttgart x Dynamo Dresden - 01/12 17:00 - DAZN 1",
-      "pubDate": "Tue, 01 Dec 2026 17:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Leões Porto Salvo (Futsal Feminino) x Torreense (Futsal Feminino) - 01/12 17:30 - Canal11",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Leões Porto Salvo (Futsal Feminino) x Torreense (Futsal Feminino) - 01/12 17:30 - Canal11",
-      "pubDate": "Tue, 01 Dec 2026 17:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Quinta dos Lombos (Basket Feminino) x GDR André de Resende (Basket Feminino) - 01/12 17:30 - DAZN 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Quinta dos Lombos (Basket Feminino) x GDR André de Resende (Basket Feminino) - 01/12 17:30 - DAZN 2",
-      "pubDate": "Tue, 01 Dec 2026 17:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Benfica (Voleibol) x Leixões (Voleibol) - 01/12 17:30 - BTv",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Benfica (Voleibol) x Leixões (Voleibol) - 01/12 17:30 - BTv",
-      "pubDate": "Tue, 01 Dec 2026 17:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Novasemente (Futsal Feminino) x GD Árvore (Futsal Feminino) - 01/12 18:00 - C11 Stream",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Novasemente (Futsal Feminino) x GD Árvore (Futsal Feminino) - 01/12 18:00 - C11 Stream",
-      "pubDate": "Tue, 01 Dec 2026 18:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Sporting (Voleibol) x Ala Nun´Álvares (Voleibol) - 01/12 18:30 - SportingTv",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Sporting (Voleibol) x Ala Nun´Álvares (Voleibol) - 01/12 18:30 - SportingTv",
-      "pubDate": "Tue, 01 Dec 2026 18:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Nun´Álvares (Futsal Feminino) x Maia Futsal (Futsal Feminino) - 01/12 19:30 - Canal11",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Nun´Álvares (Futsal Feminino) x Maia Futsal (Futsal Feminino) - 01/12 19:30 - Canal11",
-      "pubDate": "Tue, 01 Dec 2026 19:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Águas Santas (Andebol) x HC Buzau (Andebol) - 01/12 19:45 - ABola TV",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Águas Santas (Andebol) x HC Buzau (Andebol) - 01/12 19:45 - ABola TV",
-      "pubDate": "Tue, 01 Dec 2026 19:45:00",
-      "guid": ""
-    },
-    {
-      "title": "Bayern München x Hertha BSC - 01/12 19:45 - DAZN 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Bayern München x Hertha BSC - 01/12 19:45 - DAZN 1",
-      "pubDate": "Tue, 01 Dec 2026 19:45:00",
-      "guid": ""
-    },
-    {
-      "title": "Benfica (Andebol) x TT Holstebro (Andebol) - 01/12 19:45 - BTv",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Benfica (Andebol) x TT Holstebro (Andebol) - 01/12 19:45 - BTv",
-      "pubDate": "Tue, 01 Dec 2026 19:45:00",
-      "guid": ""
-    },
-    {
-      "title": "Internazionale x Genoa - 01/12 20:00 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Internazionale x Genoa - 01/12 20:00 - SportTV 1",
-      "pubDate": "Tue, 01 Dec 2026 20:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Coventry City x Ipswich Town - 01/12 20:00 - DAZN 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Coventry City x Ipswich Town - 01/12 20:00 - DAZN 2",
-      "pubDate": "Tue, 01 Dec 2026 20:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Benfica (Futsal Feminino) x Futsal Feijó (Futsal Feminino) - 01/12 21:30 - Canal11",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Benfica (Futsal Feminino) x Futsal Feijó (Futsal Feminino) - 01/12 21:30 - Canal11",
-      "pubDate": "Tue, 01 Dec 2026 21:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Chicago Bulls (Basket) x New York Knicks (Basket) - 02/12 01:00 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Chicago Bulls (Basket) x New York Knicks (Basket) - 02/12 01:00 - SportTV 1",
-      "pubDate": "Wed, 02 Dec 2026 01:00:00",
-      "guid": ""
-    },
     {
       "title": "UD Leiria (S23) x FC Felgueiras (S23) - 02/12 14:00 - Canal11",
       "link": "http://www.zerozero.pt/zapping",
@@ -342,6 +167,181 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Eslovénia (Andebol Feminino) x Islândia (Andebol Feminino) - 03/12 16:30 - RTP Play",
       "pubDate": "Thu, 03 Dec 2026 16:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Al-Hilal x Al-Diriyah - 03/12 17:30 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Al-Hilal x Al-Diriyah - 03/12 17:30 - SportTV 1",
+      "pubDate": "Thu, 03 Dec 2026 17:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Dinamarca (Andebol Feminino) x Espanha (Andebol Feminino) - 03/12 18:00 - RTP Play",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Dinamarca (Andebol Feminino) x Espanha (Andebol Feminino) - 03/12 18:00 - RTP Play",
+      "pubDate": "Thu, 03 Dec 2026 18:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Hungria (Andebol Feminino) x Montenegro (Andebol Feminino) - 03/12 19:00 - RTP Play",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Hungria (Andebol Feminino) x Montenegro (Andebol Feminino) - 03/12 19:00 - RTP Play",
+      "pubDate": "Thu, 03 Dec 2026 19:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Real Madrid (Basket) x FC Barcelona (Basket) - 03/12 19:45 - SportTV 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Real Madrid (Basket) x FC Barcelona (Basket) - 03/12 19:45 - SportTV 2",
+      "pubDate": "Thu, 03 Dec 2026 19:45:00",
+      "guid": ""
+    },
+    {
+      "title": "Sporting (Andebol) x FC Barcelona (Andebol) - 03/12 19:45 - SportingTv",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Sporting (Andebol) x FC Barcelona (Andebol) - 03/12 19:45 - SportingTv",
+      "pubDate": "Thu, 03 Dec 2026 19:45:00",
+      "guid": ""
+    },
+    {
+      "title": "Juventus x Sassuolo - 03/12 20:00 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Juventus x Sassuolo - 03/12 20:00 - SportTV 1",
+      "pubDate": "Thu, 03 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Tottenham x Fulham - 03/12 20:00 - DAZN 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Tottenham x Fulham - 03/12 20:00 - DAZN 1",
+      "pubDate": "Thu, 03 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Ajax x Den Bosch - 03/12 20:00 - DAZN 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Ajax x Den Bosch - 03/12 20:00 - DAZN 2",
+      "pubDate": "Thu, 03 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Miami Heat (Basket) x Washington Wizards (Basket) - 04/12 00:30 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Miami Heat (Basket) x Washington Wizards (Basket) - 04/12 00:30 - SportTV 1",
+      "pubDate": "Fri, 04 Dec 2026 00:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Portugal (Feminino S23) x Inglaterra (Feminino S23) - 04/12 15:00 - Canal11",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Portugal (Feminino S23) x Inglaterra (Feminino S23) - 04/12 15:00 - Canal11",
+      "pubDate": "Fri, 04 Dec 2026 15:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Al-Ahli Jeddah x Al-Faisaly FC - 04/12 15:15 - SportTV 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Al-Ahli Jeddah x Al-Faisaly FC - 04/12 15:15 - SportTV 2",
+      "pubDate": "Fri, 04 Dec 2026 15:15:00",
+      "guid": ""
+    },
+    {
+      "title": "Suíça (Andebol Feminino) x Macedónia do Norte (Andebol Feminino) - 04/12 16:30 - RTP Play",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Suíça (Andebol Feminino) x Macedónia do Norte (Andebol Feminino) - 04/12 16:30 - RTP Play",
+      "pubDate": "Fri, 04 Dec 2026 16:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Áustria (Andebol Feminino) x Croácia (Andebol Feminino) - 04/12 17:00 - RTP Play",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Áustria (Andebol Feminino) x Croácia (Andebol Feminino) - 04/12 17:00 - RTP Play",
+      "pubDate": "Fri, 04 Dec 2026 17:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Suécia (Andebol Feminino) x Alemanha (Andebol Feminino) - 04/12 17:00 - RTP Play",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Suécia (Andebol Feminino) x Alemanha (Andebol Feminino) - 04/12 17:00 - RTP Play",
+      "pubDate": "Fri, 04 Dec 2026 17:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Galatasaray x Caykur Rizespor - 04/12 17:00 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Galatasaray x Caykur Rizespor - 04/12 17:00 - SportTV 1",
+      "pubDate": "Fri, 04 Dec 2026 17:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Al-Nassr x Al-Qadisiyah - 04/12 17:30 - SportTV 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Al-Nassr x Al-Qadisiyah - 04/12 17:30 - SportTV 2",
+      "pubDate": "Fri, 04 Dec 2026 17:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Arminia Bielefeld x Dynamo Dresden - 04/12 17:30 - DAZN 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Arminia Bielefeld x Dynamo Dresden - 04/12 17:30 - DAZN 1",
+      "pubDate": "Fri, 04 Dec 2026 17:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Leixões x Feirense - 04/12 18:00 - SportTV +",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Leixões x Feirense - 04/12 18:00 - SportTV +",
+      "pubDate": "Fri, 04 Dec 2026 18:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Noruega (Andebol Feminino) x Roménia (Andebol Feminino) - 04/12 19:00 - RTP Play",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Noruega (Andebol Feminino) x Roménia (Andebol Feminino) - 04/12 19:00 - RTP Play",
+      "pubDate": "Fri, 04 Dec 2026 19:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Países Baixos (Andebol Feminino) x Chéquia (Andebol Feminino) - 04/12 19:30 - RTP Play",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Países Baixos (Andebol Feminino) x Chéquia (Andebol Feminino) - 04/12 19:30 - RTP Play",
+      "pubDate": "Fri, 04 Dec 2026 19:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Eslováquia (Andebol Feminino) x Sérvia (Andebol Feminino) - 04/12 19:30 - RTP Play",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Eslováquia (Andebol Feminino) x Sérvia (Andebol Feminino) - 04/12 19:30 - RTP Play",
+      "pubDate": "Fri, 04 Dec 2026 19:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Bayern München x SC Paderborn 07 - 04/12 19:30 - DAZN 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Bayern München x SC Paderborn 07 - 04/12 19:30 - DAZN 1",
+      "pubDate": "Fri, 04 Dec 2026 19:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Bologna x Roma - 04/12 19:45 - SportTV 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Bologna x Roma - 04/12 19:45 - SportTV 2",
+      "pubDate": "Fri, 04 Dec 2026 19:45:00",
+      "guid": ""
+    },
+    {
+      "title": "Toulouse x PSG - 04/12 19:45 - SportTV 3",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Toulouse x PSG - 04/12 19:45 - SportTV 3",
+      "pubDate": "Fri, 04 Dec 2026 19:45:00",
+      "guid": ""
+    },
+    {
+      "title": "AD Marco 09 x Varzim - 04/12 20:00 - Canal11",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "AD Marco 09 x Varzim - 04/12 20:00 - Canal11",
+      "pubDate": "Fri, 04 Dec 2026 20:00:00",
       "guid": ""
     }
   ]

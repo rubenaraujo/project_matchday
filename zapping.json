@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T07:42:58+00:00",
+  "generated": "2026-12-04T16:49:25+00:00",
   "items": [
     {
       "title": "Portugal (Feminino S23) x Inglaterra (Feminino S23) - 04/12 15:00 - Canal11",
@@ -268,6 +268,13 @@
       "guid": ""
     },
     {
+      "title": "ABC (Andebol) x Artística de Avanca (Andebol) - 05/12 15:00 - AndebolTV",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "ABC (Andebol) x Artística de Avanca (Andebol) - 05/12 15:00 - AndebolTV",
+      "pubDate": "Sat, 05 Dec 2026 15:00:00",
+      "guid": ""
+    },
+    {
       "title": "Rayo Vallecano x Levante - 05/12 15:15 - DAZN 3",
       "link": "http://www.zerozero.pt/zapping",
       "description": "Rayo Vallecano x Levante - 05/12 15:15 - DAZN 3",
@@ -338,17 +345,10 @@
       "guid": ""
     },
     {
-      "title": "St. Mirren x Hearts - 05/12 17:30 - SportTV 4",
+      "title": "Benfica (Hóquei) x Juventude de Viana (Hóquei) - 05/12 17:00 - FPP TV",
       "link": "http://www.zerozero.pt/zapping",
-      "description": "St. Mirren x Hearts - 05/12 17:30 - SportTV 4",
-      "pubDate": "Sat, 05 Dec 2026 17:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Nottingham Forest x Brighton  Hove Albion - 05/12 17:30 - DAZN 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Nottingham Forest x Brighton  Hove Albion - 05/12 17:30 - DAZN 1",
-      "pubDate": "Sat, 05 Dec 2026 17:30:00",
+      "description": "Benfica (Hóquei) x Juventude de Viana (Hóquei) - 05/12 17:00 - FPP TV",
+      "pubDate": "Sat, 05 Dec 2026 17:00:00",
       "guid": ""
     }
   ]

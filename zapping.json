@@ -1,13 +1,6 @@
 {
-  "generated": "2026-12-04T23:44:41+00:00",
+  "generated": "2026-12-05T07:18:09+00:00",
   "items": [
-    {
-      "title": "New York Islanders (Hóquei no Gelo  Seniores) x San Jose Sharks (Hóquei no Gelo  Seniores) - 05/12 00:00 - SportTV 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "New York Islanders (Hóquei no Gelo  Seniores) x San Jose Sharks (Hóquei no Gelo  Seniores) - 05/12 00:00 - SportTV 2",
-      "pubDate": "Sat, 05 Dec 2026 00:00:00",
-      "guid": ""
-    },
     {
       "title": "FC Porto (B) x Académica OAF - 05/12 11:00 - PortoCanal",
       "link": "http://www.zerozero.pt/zapping",
@@ -205,9 +198,9 @@
       "guid": ""
     },
     {
-      "title": "Benfica (Hóquei) x Juventude de Viana (Hóquei) - 05/12 17:00 - FPP TV",
+      "title": "Benfica (Hóquei) x Juventude de Viana (Hóquei) - 05/12 17:00 - BTv",
       "link": "http://www.zerozero.pt/zapping",
-      "description": "Benfica (Hóquei) x Juventude de Viana (Hóquei) - 05/12 17:00 - FPP TV",
+      "description": "Benfica (Hóquei) x Juventude de Viana (Hóquei) - 05/12 17:00 - BTv",
       "pubDate": "Sat, 05 Dec 2026 17:00:00",
       "guid": ""
     },
@@ -300,6 +293,55 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Hungria (Andebol Feminino) x Eslovénia (Andebol Feminino) - 05/12 19:00 - RTP Play",
       "pubDate": "Sat, 05 Dec 2026 19:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Ilhas Faroé (Andebol Feminino) x Ucrânia (Andebol Feminino) - 05/12 19:30 - RTP Play",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Ilhas Faroé (Andebol Feminino) x Ucrânia (Andebol Feminino) - 05/12 19:30 - RTP Play",
+      "pubDate": "Sat, 05 Dec 2026 19:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Napoli x Lecce - 05/12 19:45 - SportTV 3",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Napoli x Lecce - 05/12 19:45 - SportTV 3",
+      "pubDate": "Sat, 05 Dec 2026 19:45:00",
+      "guid": ""
+    },
+    {
+      "title": "Strasbourg x FC Lorient - 05/12 19:45 - SportTV 4",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Strasbourg x FC Lorient - 05/12 19:45 - SportTV 4",
+      "pubDate": "Sat, 05 Dec 2026 19:45:00",
+      "guid": ""
+    },
+    {
+      "title": "Lens x Le Havre - 05/12 19:45 - SportTV 5",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Lens x Le Havre - 05/12 19:45 - SportTV 5",
+      "pubDate": "Sat, 05 Dec 2026 19:45:00",
+      "guid": ""
+    },
+    {
+      "title": "USC Paredes x Paços de Ferreira - 05/12 20:00 - Canal11",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "USC Paredes x Paços de Ferreira - 05/12 20:00 - Canal11",
+      "pubDate": "Sat, 05 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Brentford x Manchester City - 05/12 20:00 - DAZN 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Brentford x Manchester City - 05/12 20:00 - DAZN 1",
+      "pubDate": "Sat, 05 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Barcelona x Celta de Vigo - 05/12 20:00 - DAZN 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Barcelona x Celta de Vigo - 05/12 20:00 - DAZN 2",
+      "pubDate": "Sat, 05 Dec 2026 20:00:00",
       "guid": ""
     }
   ]

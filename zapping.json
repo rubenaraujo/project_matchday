@@ -1,104 +1,6 @@
 {
-  "generated": "2026-12-05T07:18:09+00:00",
+  "generated": "2026-12-05T16:59:22+00:00",
   "items": [
-    {
-      "title": "FC Porto (B) x Académica OAF - 05/12 11:00 - PortoCanal",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "FC Porto (B) x Académica OAF - 05/12 11:00 - PortoCanal",
-      "pubDate": "Sat, 05 Dec 2026 11:00:00",
-      "guid": ""
-    },
-    {
-      "title": "CD Tondela x FC Penafiel - 05/12 11:00 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "CD Tondela x FC Penafiel - 05/12 11:00 - SportTV 1",
-      "pubDate": "Sat, 05 Dec 2026 11:00:00",
-      "guid": ""
-    },
-    {
-      "title": "FC Famalicão (Jun.A S19) x FC Porto (Jun.A S19) - 05/12 11:00 - Canal11",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "FC Famalicão (Jun.A S19) x FC Porto (Jun.A S19) - 05/12 11:00 - Canal11",
-      "pubDate": "Sat, 05 Dec 2026 11:00:00",
-      "guid": ""
-    },
-    {
-      "title": "FC Nürnberg x VfL Bochum - 05/12 12:00 - DAZN 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "FC Nürnberg x VfL Bochum - 05/12 12:00 - DAZN 2",
-      "pubDate": "Sat, 05 Dec 2026 12:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Bolton Wanderers x Blackburn Rovers - 05/12 12:30 - SportTV 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Bolton Wanderers x Blackburn Rovers - 05/12 12:30 - SportTV 2",
-      "pubDate": "Sat, 05 Dec 2026 12:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Chelsea x Liverpool - 05/12 12:30 - DAZN 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Chelsea x Liverpool - 05/12 12:30 - DAZN 1",
-      "pubDate": "Sat, 05 Dec 2026 12:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Racing Santander x Deportivo - 05/12 13:00 - DAZN 3",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Racing Santander x Deportivo - 05/12 13:00 - DAZN 3",
-      "pubDate": "Sat, 05 Dec 2026 13:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Monza x Como 1907 - 05/12 14:00 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Monza x Como 1907 - 05/12 14:00 - SportTV 1",
-      "pubDate": "Sat, 05 Dec 2026 14:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Santa Clara (S23) x Benfica (S23) - 05/12 14:00 - Canal11",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Santa Clara (S23) x Benfica (S23) - 05/12 14:00 - Canal11",
-      "pubDate": "Sat, 05 Dec 2026 14:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Islândia (Feminino) x Portugal (Feminino) - 05/12 14:00 - RTP1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Islândia (Feminino) x Portugal (Feminino) - 05/12 14:00 - RTP1",
-      "pubDate": "Sat, 05 Dec 2026 14:00:00",
-      "guid": ""
-    },
-    {
-      "title": "RB Leipzig x Mainz - 05/12 14:30 - DAZN 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "RB Leipzig x Mainz - 05/12 14:30 - DAZN 2",
-      "pubDate": "Sat, 05 Dec 2026 14:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Trofense x Vianense - 05/12 15:00 - C11 Stream",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Trofense x Vianense - 05/12 15:00 - C11 Stream",
-      "pubDate": "Sat, 05 Dec 2026 15:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Fafe x S. João Ver - 05/12 15:00 - C11 Stream",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Fafe x S. João Ver - 05/12 15:00 - C11 Stream",
-      "pubDate": "Sat, 05 Dec 2026 15:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Lusitano GC x Caldas SC - 05/12 15:00 - C11 Stream",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Lusitano GC x Caldas SC - 05/12 15:00 - C11 Stream",
-      "pubDate": "Sat, 05 Dec 2026 15:00:00",
-      "guid": ""
-    },
     {
       "title": "Belenenses (Andebol) x FC Porto (Andebol) - 05/12 15:00 - PortoCanal",
       "link": "http://www.zerozero.pt/zapping",
@@ -117,13 +19,6 @@
       "title": "Sporting (Basket) x FC Porto (Basket) - 05/12 15:00 - DAZN 4",
       "link": "http://www.zerozero.pt/zapping",
       "description": "Sporting (Basket) x FC Porto (Basket) - 05/12 15:00 - DAZN 4",
-      "pubDate": "Sat, 05 Dec 2026 15:00:00",
-      "guid": ""
-    },
-    {
-      "title": "ABC (Andebol) x Artística de Avanca (Andebol) - 05/12 15:00 - AndebolTV",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "ABC (Andebol) x Artística de Avanca (Andebol) - 05/12 15:00 - AndebolTV",
       "pubDate": "Sat, 05 Dec 2026 15:00:00",
       "guid": ""
     },
@@ -342,6 +237,27 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Barcelona x Celta de Vigo - 05/12 20:00 - DAZN 2",
       "pubDate": "Sat, 05 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Sporting (Futsal) x TFK Beitar Riga (Futsal) - 05/12 20:00 - SportingTv",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Sporting (Futsal) x TFK Beitar Riga (Futsal) - 05/12 20:00 - SportingTv",
+      "pubDate": "Sat, 05 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "SC Braga x FC Arouca - 05/12 20:30 - SportTV 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "SC Braga x FC Arouca - 05/12 20:30 - SportTV 2",
+      "pubDate": "Sat, 05 Dec 2026 20:30:00",
+      "guid": ""
+    },
+    {
+      "title": "FC Porto (Hóquei) x Riba d´Ave (Hóquei) - 05/12 20:30 - PortoCanal",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "FC Porto (Hóquei) x Riba d´Ave (Hóquei) - 05/12 20:30 - PortoCanal",
+      "pubDate": "Sat, 05 Dec 2026 20:30:00",
       "guid": ""
     }
   ]

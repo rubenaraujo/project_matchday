@@ -1,20 +1,6 @@
 {
-  "generated": "2026-12-06T23:12:20+00:00",
+  "generated": "2026-12-07T07:42:01+00:00",
   "items": [
-    {
-      "title": "River Plate x Independiente - 06/12 22:00 - SportTV 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "River Plate x Independiente - 06/12 22:00 - SportTV 2",
-      "pubDate": "Sun, 06 Dec 2026 22:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Rosario Central x Boca Juniors - 07/12 01:00 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Rosario Central x Boca Juniors - 07/12 01:00 - SportTV 1",
-      "pubDate": "Mon, 07 Dec 2026 01:00:00",
-      "guid": ""
-    },
     {
       "title": "Gil Vicente (S23) x Leixões (S23) - 07/12 11:00 - Canal11",
       "link": "http://www.zerozero.pt/zapping",
@@ -300,6 +286,69 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Roma x Sporting - 08/12 20:00 - SportTV 5",
       "pubDate": "Tue, 08 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "La Laguna Tenerife (Basket) x London Lions (Basket) - 08/12 20:00 - SportTV 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "La Laguna Tenerife (Basket) x London Lions (Basket) - 08/12 20:00 - SportTV 2",
+      "pubDate": "Tue, 08 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Barcelona x Manchester City - 08/12 20:00 - DAZN 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Barcelona x Manchester City - 08/12 20:00 - DAZN 1",
+      "pubDate": "Tue, 08 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Manchester United x RB Leipzig - 08/12 20:00 - DAZN 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Manchester United x RB Leipzig - 08/12 20:00 - DAZN 2",
+      "pubDate": "Tue, 08 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Aston Villa x PSG - 08/12 20:00 - DAZN 3",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Aston Villa x PSG - 08/12 20:00 - DAZN 3",
+      "pubDate": "Tue, 08 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Bayern München x Slavia Praha - 08/12 20:00 - DAZN 4",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Bayern München x Slavia Praha - 08/12 20:00 - DAZN 4",
+      "pubDate": "Tue, 08 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Torreense (Futsal Feminino) x Benfica (Futsal Feminino) - 08/12 20:15 - Canal11",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Torreense (Futsal Feminino) x Benfica (Futsal Feminino) - 08/12 20:15 - Canal11",
+      "pubDate": "Tue, 08 Dec 2026 20:15:00",
+      "guid": ""
+    },
+    {
+      "title": "Minnesota Wild (Hóquei no Gelo  Seniores) x Edmonton Oilers (Hóquei no Gelo  Seniores) - 09/12 01:00 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Minnesota Wild (Hóquei no Gelo  Seniores) x Edmonton Oilers (Hóquei no Gelo  Seniores) - 09/12 01:00 - SportTV 1",
+      "pubDate": "Wed, 09 Dec 2026 01:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Arsenal (Jun.A S19) x Real Madrid (Jun.A S19) - 09/12 13:00 - DAZN 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Arsenal (Jun.A S19) x Real Madrid (Jun.A S19) - 09/12 13:00 - DAZN 1",
+      "pubDate": "Wed, 09 Dec 2026 13:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Rio Ave (S23) x Marítimo (S23) - 09/12 15:00 - Canal11",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Rio Ave (S23) x Marítimo (S23) - 09/12 15:00 - Canal11",
+      "pubDate": "Wed, 09 Dec 2026 15:00:00",
       "guid": ""
     }
   ]

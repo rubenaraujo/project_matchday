@@ -1,34 +1,6 @@
 {
-  "generated": "2026-12-07T21:40:18+00:00",
+  "generated": "2026-12-08T07:30:43+00:00",
   "items": [
-    {
-      "title": "Fiorentina x Cagliari - 07/12 19:45 - SportTV 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Fiorentina x Cagliari - 07/12 19:45 - SportTV 2",
-      "pubDate": "Mon, 07 Dec 2026 19:45:00",
-      "guid": ""
-    },
-    {
-      "title": "Hibernian x Rangers - 07/12 20:00 - SportTV 3",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Hibernian x Rangers - 07/12 20:00 - SportTV 3",
-      "pubDate": "Mon, 07 Dec 2026 20:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Sevilla FC x Málaga CF - 07/12 20:00 - DAZN 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Sevilla FC x Málaga CF - 07/12 20:00 - DAZN 1",
-      "pubDate": "Mon, 07 Dec 2026 20:00:00",
-      "guid": ""
-    },
-    {
-      "title": "FC Alverca x Moreirense - 07/12 20:15 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "FC Alverca x Moreirense - 07/12 20:15 - SportTV 1",
-      "pubDate": "Mon, 07 Dec 2026 20:15:00",
-      "guid": ""
-    },
     {
       "title": "FC Famalicão (Jun.B S17) x FC Porto (Jun.B S17) - 08/12 11:00 - Canal11",
       "link": "http://www.zerozero.pt/zapping",
@@ -307,6 +279,76 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "FC Felgueiras (S23) x FC Penafiel (S23) - 09/12 19:00 - Canal11",
       "pubDate": "Wed, 09 Dec 2026 19:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Ucrânia (Andebol Feminino) x França (Andebol Feminino) - 09/12 19:30 - RTP Play",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Ucrânia (Andebol Feminino) x França (Andebol Feminino) - 09/12 19:30 - RTP Play",
+      "pubDate": "Wed, 09 Dec 2026 19:30:00",
+      "guid": ""
+    },
+    {
+      "title": "FC Barcelona (Andebol) x SC Magdeburg (Andebol) - 09/12 19:45 - SportTV 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "FC Barcelona (Andebol) x SC Magdeburg (Andebol) - 09/12 19:45 - SportTV 2",
+      "pubDate": "Wed, 09 Dec 2026 19:45:00",
+      "guid": ""
+    },
+    {
+      "title": "Southampton x Burnley - 09/12 20:00 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Southampton x Burnley - 09/12 20:00 - SportTV 1",
+      "pubDate": "Wed, 09 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Liverpool x FC Porto - 09/12 20:00 - SportTV 5",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Liverpool x FC Porto - 09/12 20:00 - SportTV 5",
+      "pubDate": "Wed, 09 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Arsenal x Real Madrid - 09/12 20:00 - DAZN 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Arsenal x Real Madrid - 09/12 20:00 - DAZN 1",
+      "pubDate": "Wed, 09 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "PSV x Atlético de Madrid - 09/12 20:00 - DAZN 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "PSV x Atlético de Madrid - 09/12 20:00 - DAZN 2",
+      "pubDate": "Wed, 09 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Borussia Dortmund x Internazionale - 09/12 20:00 - DAZN 3",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Borussia Dortmund x Internazionale - 09/12 20:00 - DAZN 3",
+      "pubDate": "Wed, 09 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Stuttgart x Lille - 09/12 20:00 - DAZN 4",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Stuttgart x Lille - 09/12 20:00 - DAZN 4",
+      "pubDate": "Wed, 09 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Kairat x Universitatea Craiova - 10/12 15:30 - DAZN 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Kairat x Universitatea Craiova - 10/12 15:30 - DAZN 1",
+      "pubDate": "Thu, 10 Dec 2026 15:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Brann x SC Braga - 10/12 17:45 - DAZN 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Brann x SC Braga - 10/12 17:45 - DAZN 1",
+      "pubDate": "Thu, 10 Dec 2026 17:45:00",
       "guid": ""
     }
   ]

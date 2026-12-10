@@ -1,83 +1,6 @@
 {
-  "generated": "2026-12-09T20:31:02+00:00",
+  "generated": "2026-12-10T09:20:44+00:00",
   "items": [
-    {
-      "title": "FC Felgueiras (S23) x FC Penafiel (S23) - 09/12 19:00 - Canal11",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "FC Felgueiras (S23) x FC Penafiel (S23) - 09/12 19:00 - Canal11",
-      "pubDate": "Wed, 09 Dec 2026 19:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Ucrânia (Andebol Feminino) x França (Andebol Feminino) - 09/12 19:30 - RTP Play",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Ucrânia (Andebol Feminino) x França (Andebol Feminino) - 09/12 19:30 - RTP Play",
-      "pubDate": "Wed, 09 Dec 2026 19:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Sporting (Voleibol) x VfB Friedrichshafen (Voleibol) - 09/12 19:30 - SportingTv",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Sporting (Voleibol) x VfB Friedrichshafen (Voleibol) - 09/12 19:30 - SportingTv",
-      "pubDate": "Wed, 09 Dec 2026 19:30:00",
-      "guid": ""
-    },
-    {
-      "title": "FC Barcelona (Andebol) x SC Magdeburg (Andebol) - 09/12 19:45 - SportTV 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "FC Barcelona (Andebol) x SC Magdeburg (Andebol) - 09/12 19:45 - SportTV 2",
-      "pubDate": "Wed, 09 Dec 2026 19:45:00",
-      "guid": ""
-    },
-    {
-      "title": "Southampton x Burnley - 09/12 20:00 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Southampton x Burnley - 09/12 20:00 - SportTV 1",
-      "pubDate": "Wed, 09 Dec 2026 20:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Liverpool x FC Porto - 09/12 20:00 - SportTV 5",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Liverpool x FC Porto - 09/12 20:00 - SportTV 5",
-      "pubDate": "Wed, 09 Dec 2026 20:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Arsenal x Real Madrid - 09/12 20:00 - DAZN 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Arsenal x Real Madrid - 09/12 20:00 - DAZN 1",
-      "pubDate": "Wed, 09 Dec 2026 20:00:00",
-      "guid": ""
-    },
-    {
-      "title": "PSV x Atlético de Madrid - 09/12 20:00 - DAZN 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "PSV x Atlético de Madrid - 09/12 20:00 - DAZN 2",
-      "pubDate": "Wed, 09 Dec 2026 20:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Borussia Dortmund x Internazionale - 09/12 20:00 - DAZN 3",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Borussia Dortmund x Internazionale - 09/12 20:00 - DAZN 3",
-      "pubDate": "Wed, 09 Dec 2026 20:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Stuttgart x Lille - 09/12 20:00 - DAZN 4",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Stuttgart x Lille - 09/12 20:00 - DAZN 4",
-      "pubDate": "Wed, 09 Dec 2026 20:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Benfica (Jun.B S17) x Vitória FC (Jun.B S17) - 09/12 20:30 - BTv",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Benfica (Jun.B S17) x Vitória FC (Jun.B S17) - 09/12 20:30 - BTv",
-      "pubDate": "Wed, 09 Dec 2026 20:30:00",
-      "guid": ""
-    },
     {
       "title": "Kairat x Universitatea Craiova - 10/12 15:30 - DAZN 1",
       "link": "http://www.zerozero.pt/zapping",
@@ -314,6 +237,104 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "FC Penafiel x Leixões - 12/12 14:00 - SportTV +",
       "pubDate": "Sat, 12 Dec 2026 14:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Cagliari x Venezia - 12/12 14:00 - SportTV 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Cagliari x Venezia - 12/12 14:00 - SportTV 2",
+      "pubDate": "Sat, 12 Dec 2026 14:00:00",
+      "guid": ""
+    },
+    {
+      "title": "U. Santarém x Belenenses - 12/12 14:00 - Canal11",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "U. Santarém x Belenenses - 12/12 14:00 - Canal11",
+      "pubDate": "Sat, 12 Dec 2026 14:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Borussia Dortmund x FC Augsburg - 12/12 14:30 - DAZN 3",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Borussia Dortmund x FC Augsburg - 12/12 14:30 - DAZN 3",
+      "pubDate": "Sat, 12 Dec 2026 14:30:00",
+      "guid": ""
+    },
+    {
+      "title": "S. João Ver x Trofense - 12/12 15:00 - C11 Stream",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "S. João Ver x Trofense - 12/12 15:00 - C11 Stream",
+      "pubDate": "Sat, 12 Dec 2026 15:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Portimonense (Futsal) x Ferreira do Zêzere (Futsal) - 12/12 15:00 - C11 Stream",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Portimonense (Futsal) x Ferreira do Zêzere (Futsal) - 12/12 15:00 - C11 Stream",
+      "pubDate": "Sat, 12 Dec 2026 15:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Vianense x AD Marco 09 - 12/12 15:00 - C11 Stream",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Vianense x AD Marco 09 - 12/12 15:00 - C11 Stream",
+      "pubDate": "Sat, 12 Dec 2026 15:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Atlético CP x SC Covilhã - 12/12 15:00 - C11 Stream",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Atlético CP x SC Covilhã - 12/12 15:00 - C11 Stream",
+      "pubDate": "Sat, 12 Dec 2026 15:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Liverpool x Leeds United - 12/12 15:00 - DAZN 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Liverpool x Leeds United - 12/12 15:00 - DAZN 1",
+      "pubDate": "Sat, 12 Dec 2026 15:00:00",
+      "guid": ""
+    },
+    {
+      "title": "FC Porto (Futsal) x Balantuna (Futsal) - 12/12 15:00 - PortoCanal",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "FC Porto (Futsal) x Balantuna (Futsal) - 12/12 15:00 - PortoCanal",
+      "pubDate": "Sat, 12 Dec 2026 15:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Sporting (Jun.A S19) x Farense (Jun.A S19) - 12/12 15:00 - SportingTv",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Sporting (Jun.A S19) x Farense (Jun.A S19) - 12/12 15:00 - SportingTv",
+      "pubDate": "Sat, 12 Dec 2026 15:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Villarreal CF x Rayo Vallecano - 12/12 15:15 - DAZN 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Villarreal CF x Rayo Vallecano - 12/12 15:15 - DAZN 2",
+      "pubDate": "Sat, 12 Dec 2026 15:15:00",
+      "guid": ""
+    },
+    {
+      "title": "Estoril Praia x Santa Clara - 12/12 15:30 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Estoril Praia x Santa Clara - 12/12 15:30 - SportTV 1",
+      "pubDate": "Sat, 12 Dec 2026 15:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Eyupspor x Galatasaray - 12/12 16:00 - SportTV 5",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Eyupspor x Galatasaray - 12/12 16:00 - SportTV 5",
+      "pubDate": "Sat, 12 Dec 2026 16:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Portimonense (Basket) x FC Porto (Basket) - 12/12 16:00 - DAZN 4",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Portimonense (Basket) x FC Porto (Basket) - 12/12 16:00 - DAZN 4",
+      "pubDate": "Sat, 12 Dec 2026 16:00:00",
       "guid": ""
     }
   ]

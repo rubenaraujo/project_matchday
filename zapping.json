@@ -1,41 +1,6 @@
 {
-  "generated": "2026-12-11T03:12:23+00:00",
+  "generated": "2026-12-11T20:40:10+00:00",
   "items": [
-    {
-      "title": "Al-Kholood x Al-Hilal - 11/12 14:50 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Al-Kholood x Al-Hilal - 11/12 14:50 - SportTV 1",
-      "pubDate": "Fri, 11 Dec 2026 14:50:00",
-      "guid": ""
-    },
-    {
-      "title": "Al-Ittihad Jeddah x Al-Ahli Jeddah - 11/12 17:30 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Al-Ittihad Jeddah x Al-Ahli Jeddah - 11/12 17:30 - SportTV 1",
-      "pubDate": "Fri, 11 Dec 2026 17:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Benfica (Feminino) x Valadares Gaia (Feminino) - 11/12 17:30 - Canal11",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Benfica (Feminino) x Valadares Gaia (Feminino) - 11/12 17:30 - Canal11",
-      "pubDate": "Fri, 11 Dec 2026 17:30:00",
-      "guid": ""
-    },
-    {
-      "title": "1. FC Magdeburg x FC Nürnberg - 11/12 17:30 - DAZN 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "1. FC Magdeburg x FC Nürnberg - 11/12 17:30 - DAZN 1",
-      "pubDate": "Fri, 11 Dec 2026 17:30:00",
-      "guid": ""
-    },
-    {
-      "title": "CD Mafra x Lusitano GC - 11/12 18:00 - C11 Stream",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "CD Mafra x Lusitano GC - 11/12 18:00 - C11 Stream",
-      "pubDate": "Fri, 11 Dec 2026 18:00:00",
-      "guid": ""
-    },
     {
       "title": "Hamburger SV x Schalke 04 - 11/12 19:30 - DAZN 2",
       "link": "http://www.zerozero.pt/zapping",
@@ -243,6 +208,13 @@
       "title": "FC Porto (Feminino) x Racing Power FC (Feminino) - 12/12 16:30 - Canal11",
       "link": "http://www.zerozero.pt/zapping",
       "description": "FC Porto (Feminino) x Racing Power FC (Feminino) - 12/12 16:30 - Canal11",
+      "pubDate": "Sat, 12 Dec 2026 16:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Póvoa AC (Andebol) x Marítimo (Andebol) - 12/12 16:30 - AndebolTV",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Póvoa AC (Andebol) x Marítimo (Andebol) - 12/12 16:30 - AndebolTV",
       "pubDate": "Sat, 12 Dec 2026 16:30:00",
       "guid": ""
     },

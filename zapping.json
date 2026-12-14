@@ -1,165 +1,11 @@
 {
-  "generated": "2026-12-13T17:21:11+00:00",
+  "generated": "2026-12-14T07:38:10+00:00",
   "items": [
     {
-      "title": "SC Braga (Voleibol Feminino) x Leixões (Voleibol Feminino) - 13/12 15:00 - RTP2",
+      "title": "UD Leiria (S23) x SC Braga (S23) - 14/12 15:00 - Canal11",
       "link": "http://www.zerozero.pt/zapping",
-      "description": "SC Braga (Voleibol Feminino) x Leixões (Voleibol Feminino) - 13/12 15:00 - RTP2",
-      "pubDate": "Sun, 13 Dec 2026 15:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Casa Pia AC x Nacional - 13/12 15:30 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Casa Pia AC x Nacional - 13/12 15:30 - SportTV 1",
-      "pubDate": "Sun, 13 Dec 2026 15:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Moreirense x FC Famalicão - 13/12 15:30 - V+",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Moreirense x FC Famalicão - 13/12 15:30 - V+",
-      "pubDate": "Sun, 13 Dec 2026 15:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Fenerbahçe x Trabzonspor - 13/12 16:00 - SportTV 6",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Fenerbahçe x Trabzonspor - 13/12 16:00 - SportTV 6",
-      "pubDate": "Sun, 13 Dec 2026 16:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Aliados Lordelo x Gondomar SC - 13/12 16:00 - ABola TV",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Aliados Lordelo x Gondomar SC - 13/12 16:00 - ABola TV",
-      "pubDate": "Sun, 13 Dec 2026 16:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Rennes x Monaco - 13/12 16:15 - SportTV 3",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Rennes x Monaco - 13/12 16:15 - SportTV 3",
-      "pubDate": "Sun, 13 Dec 2026 16:15:00",
-      "guid": ""
-    },
-    {
-      "title": "Coventry City x Aston Villa - 13/12 16:30 - DAZN 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Coventry City x Aston Villa - 13/12 16:30 - DAZN 1",
-      "pubDate": "Sun, 13 Dec 2026 16:30:00",
-      "guid": ""
-    },
-    {
-      "title": "TSG Hoffenheim x Bayern München - 13/12 16:30 - DAZN 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "TSG Hoffenheim x Bayern München - 13/12 16:30 - DAZN 2",
-      "pubDate": "Sun, 13 Dec 2026 16:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Sporting (Feminino) x FC Alverca (Feminino) - 13/12 17:00 - Canal11",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Sporting (Feminino) x FC Alverca (Feminino) - 13/12 17:00 - Canal11",
-      "pubDate": "Sun, 13 Dec 2026 17:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Parma x Fiorentina - 13/12 17:00 - SportTV +",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Parma x Fiorentina - 13/12 17:00 - SportTV +",
-      "pubDate": "Sun, 13 Dec 2026 17:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Real Sociedad x Getafe CF - 13/12 17:30 - DAZN 3",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Real Sociedad x Getafe CF - 13/12 17:30 - DAZN 3",
-      "pubDate": "Sun, 13 Dec 2026 17:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Vitória SC x FC Alverca - 13/12 18:00 - SportTV 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Vitória SC x FC Alverca - 13/12 18:00 - SportTV 2",
-      "pubDate": "Sun, 13 Dec 2026 18:00:00",
-      "guid": ""
-    },
-    {
-      "title": "HC Braga (Hóquei) x Riba d´Ave (Hóquei) - 13/12 18:00 - FPP TV",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "HC Braga (Hóquei) x Riba d´Ave (Hóquei) - 13/12 18:00 - FPP TV",
-      "pubDate": "Sun, 13 Dec 2026 18:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Werder Bremen x Bayer Leverkusen - 13/12 18:30 - DAZN 4",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Werder Bremen x Bayer Leverkusen - 13/12 18:30 - DAZN 4",
-      "pubDate": "Sun, 13 Dec 2026 18:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Crystal Palace x Manchester United - 13/12 19:00 - DAZN 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Crystal Palace x Manchester United - 13/12 19:00 - DAZN 1",
-      "pubDate": "Sun, 13 Dec 2026 19:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Benfica (Futsal) x SC Braga (Futsal) - 13/12 19:30 - SportTV 3",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Benfica (Futsal) x SC Braga (Futsal) - 13/12 19:30 - SportTV 3",
-      "pubDate": "Sun, 13 Dec 2026 19:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Sporting (Hóquei) x FC Porto (Hóquei) - 13/12 19:30 - SportingTv",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Sporting (Hóquei) x FC Porto (Hóquei) - 13/12 19:30 - SportingTv",
-      "pubDate": "Sun, 13 Dec 2026 19:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Napoli x AC Milan - 13/12 19:45 - SportTV 4",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Napoli x AC Milan - 13/12 19:45 - SportTV 4",
-      "pubDate": "Sun, 13 Dec 2026 19:45:00",
-      "guid": ""
-    },
-    {
-      "title": "Lyon x Marseille - 13/12 19:45 - SportTV 7",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Lyon x Marseille - 13/12 19:45 - SportTV 7",
-      "pubDate": "Sun, 13 Dec 2026 19:45:00",
-      "guid": ""
-    },
-    {
-      "title": "Real Madrid x Osasuna - 13/12 20:00 - DAZN 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Real Madrid x Osasuna - 13/12 20:00 - DAZN 2",
-      "pubDate": "Sun, 13 Dec 2026 20:00:00",
-      "guid": ""
-    },
-    {
-      "title": "FC Porto x Est. Amadora - 13/12 20:30 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "FC Porto x Est. Amadora - 13/12 20:30 - SportTV 1",
-      "pubDate": "Sun, 13 Dec 2026 20:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Oklahoma City Thunder (Basket) x Toronto Raptors (Basket) - 13/12 20:30 - SportTV 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Oklahoma City Thunder (Basket) x Toronto Raptors (Basket) - 13/12 20:30 - SportTV 2",
-      "pubDate": "Sun, 13 Dec 2026 20:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Chicago Bulls (Basket) x Houston Rockets (Basket) - 13/12 23:00 - SportTV 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Chicago Bulls (Basket) x Houston Rockets (Basket) - 13/12 23:00 - SportTV 2",
-      "pubDate": "Sun, 13 Dec 2026 23:00:00",
+      "description": "UD Leiria (S23) x SC Braga (S23) - 14/12 15:00 - Canal11",
+      "pubDate": "Mon, 14 Dec 2026 15:00:00",
       "guid": ""
     },
     {
@@ -240,10 +86,38 @@
       "guid": ""
     },
     {
+      "title": "Portugal (S15) x França (S15) - 15/12 11:00 - Canal11",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Portugal (S15) x França (S15) - 15/12 11:00 - Canal11",
+      "pubDate": "Tue, 15 Dec 2026 11:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Benfica (S23) x Portimonense (S23) - 15/12 14:00 - Canal11",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Benfica (S23) x Portimonense (S23) - 15/12 14:00 - Canal11",
+      "pubDate": "Tue, 15 Dec 2026 14:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Portugal (Feminino S15) x Ucrânia (Feminino S15) - 15/12 16:00 - Canal11",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Portugal (Feminino S15) x Ucrânia (Feminino S15) - 15/12 16:00 - Canal11",
+      "pubDate": "Tue, 15 Dec 2026 16:00:00",
+      "guid": ""
+    },
+    {
       "title": "Al-Ahli Jeddah x Al-Ettifaq - 15/12 17:30 - SportTV 1",
       "link": "http://www.zerozero.pt/zapping",
       "description": "Al-Ahli Jeddah x Al-Ettifaq - 15/12 17:30 - SportTV 1",
       "pubDate": "Tue, 15 Dec 2026 17:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Espanha (Futsal Feminino) x Portugal (Futsal Feminino) - 15/12 18:00 - Canal11",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Espanha (Futsal Feminino) x Portugal (Futsal Feminino) - 15/12 18:00 - Canal11",
+      "pubDate": "Tue, 15 Dec 2026 18:00:00",
       "guid": ""
     },
     {
@@ -258,6 +132,223 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Bologna x Palermo - 15/12 20:00 - SportTV 2",
       "pubDate": "Tue, 15 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Sporting (Andebol) x Belenenses (Andebol) - 15/12 20:00 - SportingTv",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Sporting (Andebol) x Belenenses (Andebol) - 15/12 20:00 - SportingTv",
+      "pubDate": "Tue, 15 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "FC Porto (Andebol) x AD Carvalhos (Andebol) - 15/12 20:00 - PortoCanal",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "FC Porto (Andebol) x AD Carvalhos (Andebol) - 15/12 20:00 - PortoCanal",
+      "pubDate": "Tue, 15 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Sporting (S23) x FC Famalicão (S23) - 15/12 20:15 - Canal11",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Sporting (S23) x FC Famalicão (S23) - 15/12 20:15 - Canal11",
+      "pubDate": "Tue, 15 Dec 2026 20:15:00",
+      "guid": ""
+    },
+    {
+      "title": "Cleveland Cavaliers (Basket) x San Antonio Spurs (Basket) - 16/12 01:00 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Cleveland Cavaliers (Basket) x San Antonio Spurs (Basket) - 16/12 01:00 - SportTV 1",
+      "pubDate": "Wed, 16 Dec 2026 01:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Portugal (S16) x Itália (S16) - 16/12 11:00 - Canal11",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Portugal (S16) x Itália (S16) - 16/12 11:00 - Canal11",
+      "pubDate": "Wed, 16 Dec 2026 11:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Vianense x CD Mafra - 16/12 14:00 - Canal11",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Vianense x CD Mafra - 16/12 14:00 - Canal11",
+      "pubDate": "Wed, 16 Dec 2026 14:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Al-Fayha x Al-Nassr - 16/12 17:30 - SportTV 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Al-Fayha x Al-Nassr - 16/12 17:30 - SportTV 2",
+      "pubDate": "Wed, 16 Dec 2026 17:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Marítimo x Lusitânia de Lourosa - 16/12 18:00 - Canal11",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Marítimo x Lusitânia de Lourosa - 16/12 18:00 - Canal11",
+      "pubDate": "Wed, 16 Dec 2026 18:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Benfica (Futsal) x Torreense (Futsal) - 16/12 18:00 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Benfica (Futsal) x Torreense (Futsal) - 16/12 18:00 - SportTV 1",
+      "pubDate": "Wed, 16 Dec 2026 18:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Espanha (Futsal Feminino) x Portugal (Futsal Feminino) - 16/12 18:00 - Canal11",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Espanha (Futsal Feminino) x Portugal (Futsal Feminino) - 16/12 18:00 - Canal11",
+      "pubDate": "Wed, 16 Dec 2026 18:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Crystal Palace x Sunderland - 16/12 19:30 - SportTV 6",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Crystal Palace x Sunderland - 16/12 19:30 - SportTV 6",
+      "pubDate": "Wed, 16 Dec 2026 19:30:00",
+      "guid": ""
+    },
+    {
+      "title": "HB Koge (Feminino) x Benfica (Feminino) - 16/12 20:00 - RTP2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "HB Koge (Feminino) x Benfica (Feminino) - 16/12 20:00 - RTP2",
+      "pubDate": "Wed, 16 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Napoli x Fiorentina - 16/12 20:00 - SportTV 4",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Napoli x Fiorentina - 16/12 20:00 - SportTV 4",
+      "pubDate": "Wed, 16 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Liverpool x Bournemouth - 16/12 20:00 - SportTV 3",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Liverpool x Bournemouth - 16/12 20:00 - SportTV 3",
+      "pubDate": "Wed, 16 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "GC Santo Tirso (Andebol) x ABC (Andebol) - 16/12 20:00 - ABola TV",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "GC Santo Tirso (Andebol) x ABC (Andebol) - 16/12 20:00 - ABola TV",
+      "pubDate": "Wed, 16 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Ferreira do Zêzere (Futsal) x Sporting (Futsal) - 16/12 20:30 - SportTV 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Ferreira do Zêzere (Futsal) x Sporting (Futsal) - 16/12 20:30 - SportTV 2",
+      "pubDate": "Wed, 16 Dec 2026 20:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Sporting x Atlético CP - 16/12 20:45 - RTP1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Sporting x Atlético CP - 16/12 20:45 - RTP1",
+      "pubDate": "Wed, 16 Dec 2026 20:45:00",
+      "guid": ""
+    },
+    {
+      "title": "Águas Santas (Andebol) x Vitória SC (Andebol) - 16/12 21:00 - AndebolTV",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Águas Santas (Andebol) x Vitória SC (Andebol) - 16/12 21:00 - AndebolTV",
+      "pubDate": "Wed, 16 Dec 2026 21:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Artística de Avanca (Andebol) x Benfica (Andebol) - 16/12 21:00 - AndebolTV",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Artística de Avanca (Andebol) x Benfica (Andebol) - 16/12 21:00 - AndebolTV",
+      "pubDate": "Wed, 16 Dec 2026 21:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Detroit Pistons (Basket) x Phoenix Suns (Basket) - 17/12 00:00 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Detroit Pistons (Basket) x Phoenix Suns (Basket) - 17/12 00:00 - SportTV 1",
+      "pubDate": "Thu, 17 Dec 2026 00:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Minnesota Timberwolves (Basket) x LA Lakers (Basket) - 17/12 02:30 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Minnesota Timberwolves (Basket) x LA Lakers (Basket) - 17/12 02:30 - SportTV 1",
+      "pubDate": "Thu, 17 Dec 2026 02:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Portugal (Feminino S15) x Grécia (Feminino S15) - 17/12 15:00 - Canal11",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Portugal (Feminino S15) x Grécia (Feminino S15) - 17/12 15:00 - Canal11",
+      "pubDate": "Thu, 17 Dec 2026 15:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Portugal (S15) x Inglaterra (S15) - 17/12 17:00 - Canal11",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Portugal (S15) x Inglaterra (S15) - 17/12 17:00 - Canal11",
+      "pubDate": "Thu, 17 Dec 2026 17:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Al-Hilal x Abha Club - 17/12 17:30 - SportTV 3",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Al-Hilal x Abha Club - 17/12 17:30 - SportTV 3",
+      "pubDate": "Thu, 17 Dec 2026 17:30:00",
+      "guid": ""
+    },
+    {
+      "title": "UD Leiria x FC Porto - 17/12 19:00 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "UD Leiria x FC Porto - 17/12 19:00 - SportTV 1",
+      "pubDate": "Thu, 17 Dec 2026 19:00:00",
+      "guid": ""
+    },
+    {
+      "title": "SC Braga x Egnatia - 17/12 20:00 - DAZN 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "SC Braga x Egnatia - 17/12 20:00 - DAZN 1",
+      "pubDate": "Thu, 17 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Fleetwood Town x Everton - 17/12 20:00 - SportTV 3",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Fleetwood Town x Everton - 17/12 20:00 - SportTV 3",
+      "pubDate": "Thu, 17 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Benfica x CD Tondela - 17/12 20:45 - RTP1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Benfica x CD Tondela - 17/12 20:45 - RTP1",
+      "pubDate": "Thu, 17 Dec 2026 20:45:00",
+      "guid": ""
+    },
+    {
+      "title": "Denver Nuggets (Basket) x Atlanta Hawks (Basket) - 18/12 02:00 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Denver Nuggets (Basket) x Atlanta Hawks (Basket) - 18/12 02:00 - SportTV 1",
+      "pubDate": "Fri, 18 Dec 2026 02:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Portugal (S16) x Itália (S16) - 18/12 11:00 - Canal11",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Portugal (S16) x Itália (S16) - 18/12 11:00 - Canal11",
+      "pubDate": "Fri, 18 Dec 2026 11:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Kasimpasa x Fenerbahçe - 18/12 17:00 - SportTV 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Kasimpasa x Fenerbahçe - 18/12 17:00 - SportTV 2",
+      "pubDate": "Fri, 18 Dec 2026 17:00:00",
       "guid": ""
     }
   ]

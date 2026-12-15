@@ -1,90 +1,6 @@
 {
-  "generated": "2026-12-14T07:38:10+00:00",
+  "generated": "2026-12-15T04:52:09+00:00",
   "items": [
-    {
-      "title": "UD Leiria (S23) x SC Braga (S23) - 14/12 15:00 - Canal11",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "UD Leiria (S23) x SC Braga (S23) - 14/12 15:00 - Canal11",
-      "pubDate": "Mon, 14 Dec 2026 15:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Gazisehir Gaziantep x Besiktas - 14/12 17:00 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Gazisehir Gaziantep x Besiktas - 14/12 17:00 - SportTV 1",
-      "pubDate": "Mon, 14 Dec 2026 17:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Atalanta x Genoa - 14/12 17:30 - SportTV 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Atalanta x Genoa - 14/12 17:30 - SportTV 2",
-      "pubDate": "Mon, 14 Dec 2026 17:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Benfica (B) x FC Vizela - 14/12 18:00 - BTv",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Benfica (B) x FC Vizela - 14/12 18:00 - BTv",
-      "pubDate": "Mon, 14 Dec 2026 18:00:00",
-      "guid": ""
-    },
-    {
-      "title": "FC Felgueiras x Torreense - 14/12 18:45 - SportTV 3",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "FC Felgueiras x Torreense - 14/12 18:45 - SportTV 3",
-      "pubDate": "Mon, 14 Dec 2026 18:45:00",
-      "guid": ""
-    },
-    {
-      "title": "Ottawa Senators (Hóquei no Gelo  Seniores) x Buffalo Sabres (Hóquei no Gelo  Seniores) - 14/12 19:00 - SportTV 4",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Ottawa Senators (Hóquei no Gelo  Seniores) x Buffalo Sabres (Hóquei no Gelo  Seniores) - 14/12 19:00 - SportTV 4",
-      "pubDate": "Mon, 14 Dec 2026 19:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Juventus x Monza - 14/12 19:45 - SportTV 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Juventus x Monza - 14/12 19:45 - SportTV 2",
-      "pubDate": "Mon, 14 Dec 2026 19:45:00",
-      "guid": ""
-    },
-    {
-      "title": "Hull City x Tottenham - 14/12 20:00 - DAZN 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Hull City x Tottenham - 14/12 20:00 - DAZN 1",
-      "pubDate": "Mon, 14 Dec 2026 20:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Espanyol x Celta de Vigo - 14/12 20:00 - DAZN 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Espanyol x Celta de Vigo - 14/12 20:00 - DAZN 2",
-      "pubDate": "Mon, 14 Dec 2026 20:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Benfica x SC Braga - 14/12 20:15 - BTv",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Benfica x SC Braga - 14/12 20:15 - BTv",
-      "pubDate": "Mon, 14 Dec 2026 20:15:00",
-      "guid": ""
-    },
-    {
-      "title": "GD Chaves x FC Porto - 14/12 20:45 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "GD Chaves x FC Porto - 14/12 20:45 - SportTV 1",
-      "pubDate": "Mon, 14 Dec 2026 20:45:00",
-      "guid": ""
-    },
-    {
-      "title": "Boston Celtics (Basket) x Washington Wizards (Basket) - 15/12 00:30 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Boston Celtics (Basket) x Washington Wizards (Basket) - 15/12 00:30 - SportTV 1",
-      "pubDate": "Tue, 15 Dec 2026 00:30:00",
-      "guid": ""
-    },
     {
       "title": "Portugal (S15) x França (S15) - 15/12 11:00 - Canal11",
       "link": "http://www.zerozero.pt/zapping",
@@ -97,6 +13,13 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Benfica (S23) x Portimonense (S23) - 15/12 14:00 - Canal11",
       "pubDate": "Tue, 15 Dec 2026 14:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Bravos do Maquis x 1º de Agosto - 15/12 14:30 - ABola TV",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Bravos do Maquis x 1º de Agosto - 15/12 14:30 - ABola TV",
+      "pubDate": "Tue, 15 Dec 2026 14:30:00",
       "guid": ""
     },
     {
@@ -118,6 +41,13 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Espanha (Futsal Feminino) x Portugal (Futsal Feminino) - 15/12 18:00 - Canal11",
       "pubDate": "Tue, 15 Dec 2026 18:00:00",
+      "guid": ""
+    },
+    {
+      "title": "KidsUs Manresa (Basket) x Bahçesehir Koleji (Basket) - 15/12 19:30 - SportTV 3",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "KidsUs Manresa (Basket) x Bahçesehir Koleji (Basket) - 15/12 19:30 - SportTV 3",
+      "pubDate": "Tue, 15 Dec 2026 19:30:00",
       "guid": ""
     },
     {
@@ -177,10 +107,24 @@
       "guid": ""
     },
     {
+      "title": "Wiliete de Benguela x Interclube - 16/12 16:00 - ABola TV",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Wiliete de Benguela x Interclube - 16/12 16:00 - ABola TV",
+      "pubDate": "Wed, 16 Dec 2026 16:00:00",
+      "guid": ""
+    },
+    {
       "title": "Al-Fayha x Al-Nassr - 16/12 17:30 - SportTV 2",
       "link": "http://www.zerozero.pt/zapping",
       "description": "Al-Fayha x Al-Nassr - 16/12 17:30 - SportTV 2",
       "pubDate": "Wed, 16 Dec 2026 17:30:00",
+      "guid": ""
+    },
+    {
+      "title": "GVVV x Feyenoord - 16/12 17:45 - DAZN 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "GVVV x Feyenoord - 16/12 17:45 - DAZN 1",
+      "pubDate": "Wed, 16 Dec 2026 17:45:00",
       "guid": ""
     },
     {
@@ -198,10 +142,10 @@
       "guid": ""
     },
     {
-      "title": "Espanha (Futsal Feminino) x Portugal (Futsal Feminino) - 16/12 18:00 - Canal11",
+      "title": "Sporting (Basket) x Gence BK (Basket) - 16/12 18:30 - SportingTv",
       "link": "http://www.zerozero.pt/zapping",
-      "description": "Espanha (Futsal Feminino) x Portugal (Futsal Feminino) - 16/12 18:00 - Canal11",
-      "pubDate": "Wed, 16 Dec 2026 18:00:00",
+      "description": "Sporting (Basket) x Gence BK (Basket) - 16/12 18:30 - SportingTv",
+      "pubDate": "Wed, 16 Dec 2026 18:30:00",
       "guid": ""
     },
     {
@@ -236,6 +180,13 @@
       "title": "GC Santo Tirso (Andebol) x ABC (Andebol) - 16/12 20:00 - ABola TV",
       "link": "http://www.zerozero.pt/zapping",
       "description": "GC Santo Tirso (Andebol) x ABC (Andebol) - 16/12 20:00 - ABola TV",
+      "pubDate": "Wed, 16 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "PSV x Vitesse - 16/12 20:00 - DAZN 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "PSV x Vitesse - 16/12 20:00 - DAZN 1",
       "pubDate": "Wed, 16 Dec 2026 20:00:00",
       "guid": ""
     },
@@ -296,9 +247,9 @@
       "guid": ""
     },
     {
-      "title": "Al-Hilal x Abha Club - 17/12 17:30 - SportTV 3",
+      "title": "Al-Hilal x Abha Club - 17/12 17:30 - SportTV 2",
       "link": "http://www.zerozero.pt/zapping",
-      "description": "Al-Hilal x Abha Club - 17/12 17:30 - SportTV 3",
+      "description": "Al-Hilal x Abha Club - 17/12 17:30 - SportTV 2",
       "pubDate": "Thu, 17 Dec 2026 17:30:00",
       "guid": ""
     },
@@ -310,16 +261,44 @@
       "guid": ""
     },
     {
-      "title": "SC Braga x Egnatia - 17/12 20:00 - DAZN 1",
+      "title": "Fleetwood Town x Everton - 17/12 20:00 - SportTV 3",
       "link": "http://www.zerozero.pt/zapping",
-      "description": "SC Braga x Egnatia - 17/12 20:00 - DAZN 1",
+      "description": "Fleetwood Town x Everton - 17/12 20:00 - SportTV 3",
       "pubDate": "Thu, 17 Dec 2026 20:00:00",
       "guid": ""
     },
     {
-      "title": "Fleetwood Town x Everton - 17/12 20:00 - SportTV 3",
+      "title": "SC Braga x Egnatia - 17/12 20:00 - SportTV 5",
       "link": "http://www.zerozero.pt/zapping",
-      "description": "Fleetwood Town x Everton - 17/12 20:00 - SportTV 3",
+      "description": "SC Braga x Egnatia - 17/12 20:00 - SportTV 5",
+      "pubDate": "Thu, 17 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Ajax x Getafe CF - 17/12 20:00 - DAZN 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Ajax x Getafe CF - 17/12 20:00 - DAZN 1",
+      "pubDate": "Thu, 17 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Panathinaikos x Brighton  Hove Albion - 17/12 20:00 - DAZN 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Panathinaikos x Brighton  Hove Albion - 17/12 20:00 - DAZN 2",
+      "pubDate": "Thu, 17 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Atalanta x Mjallby - 17/12 20:00 - DAZN 3",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Atalanta x Mjallby - 17/12 20:00 - DAZN 3",
+      "pubDate": "Thu, 17 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Crvena Zvezda x Trabzonspor - 17/12 20:00 - DAZN 4",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Crvena Zvezda x Trabzonspor - 17/12 20:00 - DAZN 4",
       "pubDate": "Thu, 17 Dec 2026 20:00:00",
       "guid": ""
     },
@@ -349,6 +328,13 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Kasimpasa x Fenerbahçe - 18/12 17:00 - SportTV 2",
       "pubDate": "Fri, 18 Dec 2026 17:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Frosinone x Lazio - 18/12 17:30 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Frosinone x Lazio - 18/12 17:30 - SportTV 1",
+      "pubDate": "Fri, 18 Dec 2026 17:30:00",
       "guid": ""
     }
   ]

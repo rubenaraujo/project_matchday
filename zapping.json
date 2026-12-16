@@ -1,83 +1,6 @@
 {
-  "generated": "2026-12-16T12:16:40+00:00",
+  "generated": "2026-12-16T21:37:26+00:00",
   "items": [
-    {
-      "title": "Portugal (S16) x Itália (S16) - 16/12 11:00 - Canal11",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Portugal (S16) x Itália (S16) - 16/12 11:00 - Canal11",
-      "pubDate": "Wed, 16 Dec 2026 11:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Vianense x CD Mafra - 16/12 14:00 - Canal11",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Vianense x CD Mafra - 16/12 14:00 - Canal11",
-      "pubDate": "Wed, 16 Dec 2026 14:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Wiliete de Benguela x Interclube - 16/12 16:00 - ABola TV",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Wiliete de Benguela x Interclube - 16/12 16:00 - ABola TV",
-      "pubDate": "Wed, 16 Dec 2026 16:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Al-Fayha x Al-Nassr - 16/12 16:00 - SportTV 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Al-Fayha x Al-Nassr - 16/12 16:00 - SportTV 2",
-      "pubDate": "Wed, 16 Dec 2026 16:00:00",
-      "guid": ""
-    },
-    {
-      "title": "PSG x Sundowns - 16/12 16:00 - LiveModeTV",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "PSG x Sundowns - 16/12 16:00 - LiveModeTV",
-      "pubDate": "Wed, 16 Dec 2026 16:00:00",
-      "guid": ""
-    },
-    {
-      "title": "GVVV x Feyenoord - 16/12 17:45 - DAZN 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "GVVV x Feyenoord - 16/12 17:45 - DAZN 1",
-      "pubDate": "Wed, 16 Dec 2026 17:45:00",
-      "guid": ""
-    },
-    {
-      "title": "Marítimo x Lusitânia de Lourosa - 16/12 18:00 - Canal11",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Marítimo x Lusitânia de Lourosa - 16/12 18:00 - Canal11",
-      "pubDate": "Wed, 16 Dec 2026 18:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Benfica (Futsal) x Torreense (Futsal) - 16/12 18:00 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Benfica (Futsal) x Torreense (Futsal) - 16/12 18:00 - SportTV 1",
-      "pubDate": "Wed, 16 Dec 2026 18:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Sporting (Basket) x Gence BK (Basket) - 16/12 18:30 - SportingTv",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Sporting (Basket) x Gence BK (Basket) - 16/12 18:30 - SportingTv",
-      "pubDate": "Wed, 16 Dec 2026 18:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Panathinaikos (Basket) x Crvena Zvezda (Basket) - 16/12 19:15 - SportTV 5",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Panathinaikos (Basket) x Crvena Zvezda (Basket) - 16/12 19:15 - SportTV 5",
-      "pubDate": "Wed, 16 Dec 2026 19:15:00",
-      "guid": ""
-    },
-    {
-      "title": "Crystal Palace x Sunderland - 16/12 19:30 - SportTV 6",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Crystal Palace x Sunderland - 16/12 19:30 - SportTV 6",
-      "pubDate": "Wed, 16 Dec 2026 19:30:00",
-      "guid": ""
-    },
     {
       "title": "HB Koge (Feminino) x Benfica (Feminino) - 16/12 20:00 - RTP2",
       "link": "http://www.zerozero.pt/zapping",
@@ -96,13 +19,6 @@
       "title": "Liverpool x Bournemouth - 16/12 20:00 - SportTV 3",
       "link": "http://www.zerozero.pt/zapping",
       "description": "Liverpool x Bournemouth - 16/12 20:00 - SportTV 3",
-      "pubDate": "Wed, 16 Dec 2026 20:00:00",
-      "guid": ""
-    },
-    {
-      "title": "GC Santo Tirso (Andebol) x ABC (Andebol) - 16/12 20:00 - ABola TV",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "GC Santo Tirso (Andebol) x ABC (Andebol) - 16/12 20:00 - ABola TV",
       "pubDate": "Wed, 16 Dec 2026 20:00:00",
       "guid": ""
     },
@@ -342,6 +258,41 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Lecce x Internazionale - 18/12 19:45 - SportTV 2",
       "pubDate": "Fri, 18 Dec 2026 19:45:00",
+      "guid": ""
+    },
+    {
+      "title": "Torreense (Feminino) x FC Porto (Feminino) - 18/12 20:00 - Canal11",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Torreense (Feminino) x FC Porto (Feminino) - 18/12 20:00 - Canal11",
+      "pubDate": "Fri, 18 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Sporting (Jun.C S15) x Estoril Praia (Jun.C S15) - 18/12 20:00 - SportingTv",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Sporting (Jun.C S15) x Estoril Praia (Jun.C S15) - 18/12 20:00 - SportingTv",
+      "pubDate": "Fri, 18 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Académica OAF x AFS - 18/12 20:15 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Académica OAF x AFS - 18/12 20:15 - SportTV 1",
+      "pubDate": "Fri, 18 Dec 2026 20:15:00",
+      "guid": ""
+    },
+    {
+      "title": "Belenenses x Vitória Sernache - 19/12 11:00 - Canal11",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Belenenses x Vitória Sernache - 19/12 11:00 - Canal11",
+      "pubDate": "Sat, 19 Dec 2026 11:00:00",
+      "guid": ""
+    },
+    {
+      "title": "FC Porto (Jun.A S19) x SC Braga (Jun.A S19) - 19/12 11:00 - PortoCanal",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "FC Porto (Jun.A S19) x SC Braga (Jun.A S19) - 19/12 11:00 - PortoCanal",
+      "pubDate": "Sat, 19 Dec 2026 11:00:00",
       "guid": ""
     }
   ]

@@ -1,20 +1,6 @@
 {
-  "generated": "2026-12-17T02:09:07+00:00",
+  "generated": "2026-12-17T09:32:31+00:00",
   "items": [
-    {
-      "title": "Detroit Pistons (Basket) x Phoenix Suns (Basket) - 17/12 00:00 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Detroit Pistons (Basket) x Phoenix Suns (Basket) - 17/12 00:00 - SportTV 1",
-      "pubDate": "Thu, 17 Dec 2026 00:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Minnesota Timberwolves (Basket) x LA Lakers (Basket) - 17/12 02:30 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Minnesota Timberwolves (Basket) x LA Lakers (Basket) - 17/12 02:30 - SportTV 1",
-      "pubDate": "Thu, 17 Dec 2026 02:30:00",
-      "guid": ""
-    },
     {
       "title": "Portugal (Feminino S15) x Grécia (Feminino S15) - 17/12 15:00 - Canal11",
       "link": "http://www.zerozero.pt/zapping",
@@ -349,6 +335,20 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Vitória SC (Basket) x CP Esgueira (Basket) - 19/12 17:00 - DAZN 4",
       "pubDate": "Sat, 19 Dec 2026 17:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Liverpool x Tottenham - 19/12 17:30 - DAZN 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Liverpool x Tottenham - 19/12 17:30 - DAZN 1",
+      "pubDate": "Sat, 19 Dec 2026 17:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Osasuna x Villarreal CF - 19/12 17:30 - DAZN 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Osasuna x Villarreal CF - 19/12 17:30 - DAZN 2",
+      "pubDate": "Sat, 19 Dec 2026 17:30:00",
       "guid": ""
     }
   ]

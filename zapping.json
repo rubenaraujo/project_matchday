@@ -1,27 +1,6 @@
 {
-  "generated": "2026-12-18T14:54:33+00:00",
+  "generated": "2026-12-18T19:37:50+00:00",
   "items": [
-    {
-      "title": "Kasimpasa x Fenerbahçe - 18/12 17:00 - SportTV 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Kasimpasa x Fenerbahçe - 18/12 17:00 - SportTV 2",
-      "pubDate": "Fri, 18 Dec 2026 17:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Frosinone x Lazio - 18/12 17:30 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Frosinone x Lazio - 18/12 17:30 - SportTV 1",
-      "pubDate": "Fri, 18 Dec 2026 17:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Energie Cottbus x Holstein Kiel - 18/12 17:30 - DAZN 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Energie Cottbus x Holstein Kiel - 18/12 17:30 - DAZN 1",
-      "pubDate": "Fri, 18 Dec 2026 17:30:00",
-      "guid": ""
-    },
     {
       "title": "Estoril Praia (S23) x Benfica (S23) - 18/12 18:00 - Canal11",
       "link": "http://www.zerozero.pt/zapping",
@@ -328,6 +307,13 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Sporting (Futsal  Jun.A S19) x Quinta dos Lombos (Futsal  Jun.A S19) - 19/12 21:30 - SportingTv",
       "pubDate": "Sat, 19 Dec 2026 21:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Charlotte Hornets (Basket) x Portland Trail Blazers (Basket) - 19/12 23:00 - SportTV 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Charlotte Hornets (Basket) x Portland Trail Blazers (Basket) - 19/12 23:00 - SportTV 2",
+      "pubDate": "Sat, 19 Dec 2026 23:00:00",
       "guid": ""
     }
   ]

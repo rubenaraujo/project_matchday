@@ -1,55 +1,6 @@
 {
-  "generated": "2026-12-18T19:37:50+00:00",
+  "generated": "2026-12-18T23:30:02+00:00",
   "items": [
-    {
-      "title": "Estoril Praia (S23) x Benfica (S23) - 18/12 18:00 - Canal11",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Estoril Praia (S23) x Benfica (S23) - 18/12 18:00 - Canal11",
-      "pubDate": "Fri, 18 Dec 2026 18:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Ottawa Senators (Hóquei no Gelo  Seniores) x Chicago Blackhawks (Hóquei no Gelo  Seniores) - 18/12 18:00 - SportTV 3",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Ottawa Senators (Hóquei no Gelo  Seniores) x Chicago Blackhawks (Hóquei no Gelo  Seniores) - 18/12 18:00 - SportTV 3",
-      "pubDate": "Fri, 18 Dec 2026 18:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Bayern München x Werder Bremen - 18/12 19:30 - DAZN 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Bayern München x Werder Bremen - 18/12 19:30 - DAZN 1",
-      "pubDate": "Fri, 18 Dec 2026 19:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Lecce x Internazionale - 18/12 19:45 - SportTV 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Lecce x Internazionale - 18/12 19:45 - SportTV 2",
-      "pubDate": "Fri, 18 Dec 2026 19:45:00",
-      "guid": ""
-    },
-    {
-      "title": "Torreense (Feminino) x FC Porto (Feminino) - 18/12 20:00 - Canal11",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Torreense (Feminino) x FC Porto (Feminino) - 18/12 20:00 - Canal11",
-      "pubDate": "Fri, 18 Dec 2026 20:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Sporting (Jun.C S15) x Estoril Praia (Jun.C S15) - 18/12 20:00 - SportingTv",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Sporting (Jun.C S15) x Estoril Praia (Jun.C S15) - 18/12 20:00 - SportingTv",
-      "pubDate": "Fri, 18 Dec 2026 20:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Académica OAF x AFS - 18/12 20:15 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Académica OAF x AFS - 18/12 20:15 - SportTV 1",
-      "pubDate": "Fri, 18 Dec 2026 20:15:00",
-      "guid": ""
-    },
     {
       "title": "Belenenses x Vitória Sernache - 19/12 11:00 - Canal11",
       "link": "http://www.zerozero.pt/zapping",
@@ -314,6 +265,34 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Charlotte Hornets (Basket) x Portland Trail Blazers (Basket) - 19/12 23:00 - SportTV 2",
       "pubDate": "Sat, 19 Dec 2026 23:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Buffalo Bills (Fut. Americano) x Chicago Bears (Fut. Americano) - 20/12 01:20 - DAZN 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Buffalo Bills (Fut. Americano) x Chicago Bears (Fut. Americano) - 20/12 01:20 - DAZN 1",
+      "pubDate": "Sun, 20 Dec 2026 01:20:00",
+      "guid": ""
+    },
+    {
+      "title": "Denver Nuggets (Basket) x LA Lakers (Basket) - 20/12 02:00 - SportTV 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Denver Nuggets (Basket) x LA Lakers (Basket) - 20/12 02:00 - SportTV 2",
+      "pubDate": "Sun, 20 Dec 2026 02:00:00",
+      "guid": ""
+    },
+    {
+      "title": "FC Vizela x FC Penafiel - 20/12 11:00 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "FC Vizela x FC Penafiel - 20/12 11:00 - SportTV 1",
+      "pubDate": "Sun, 20 Dec 2026 11:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Portugal (S15) x Itália (S15) - 20/12 11:00 - Canal11",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Portugal (S15) x Itália (S15) - 20/12 11:00 - Canal11",
+      "pubDate": "Sun, 20 Dec 2026 11:00:00",
       "guid": ""
     }
   ]

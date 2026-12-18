@@ -1,69 +1,6 @@
 {
-  "generated": "2026-12-17T21:03:43+00:00",
+  "generated": "2026-12-18T01:20:52+00:00",
   "items": [
-    {
-      "title": "Real Madrid (Basket) x Valencia Basket (Basket) - 17/12 19:45 - SportTV 4",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Real Madrid (Basket) x Valencia Basket (Basket) - 17/12 19:45 - SportTV 4",
-      "pubDate": "Thu, 17 Dec 2026 19:45:00",
-      "guid": ""
-    },
-    {
-      "title": "SC Braga x Egnatia - 17/12 20:00 - SportTV 5",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "SC Braga x Egnatia - 17/12 20:00 - SportTV 5",
-      "pubDate": "Thu, 17 Dec 2026 20:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Ajax x Getafe CF - 17/12 20:00 - DAZN 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Ajax x Getafe CF - 17/12 20:00 - DAZN 1",
-      "pubDate": "Thu, 17 Dec 2026 20:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Panathinaikos x Brighton  Hove Albion - 17/12 20:00 - DAZN 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Panathinaikos x Brighton  Hove Albion - 17/12 20:00 - DAZN 2",
-      "pubDate": "Thu, 17 Dec 2026 20:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Atalanta x Mjällby AIF - 17/12 20:00 - DAZN 3",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Atalanta x Mjällby AIF - 17/12 20:00 - DAZN 3",
-      "pubDate": "Thu, 17 Dec 2026 20:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Crvena Zvezda x Trabzonspor - 17/12 20:00 - DAZN 4",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Crvena Zvezda x Trabzonspor - 17/12 20:00 - DAZN 4",
-      "pubDate": "Thu, 17 Dec 2026 20:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Ávila x Real Madrid - 17/12 20:00 - SportTV 3",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Ávila x Real Madrid - 17/12 20:00 - SportTV 3",
-      "pubDate": "Thu, 17 Dec 2026 20:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Fleetwood Town x Everton - 17/12 20:00 - SportTV 6",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Fleetwood Town x Everton - 17/12 20:00 - SportTV 6",
-      "pubDate": "Thu, 17 Dec 2026 20:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Benfica x CD Tondela - 17/12 20:45 - RTP1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Benfica x CD Tondela - 17/12 20:45 - RTP1",
-      "pubDate": "Thu, 17 Dec 2026 20:45:00",
-      "guid": ""
-    },
     {
       "title": "Los Angeles Chargers (Fut. Americano) x San Francisco 49ers (Fut. Americano) - 18/12 01:15 - DAZN 1",
       "link": "http://www.zerozero.pt/zapping",
@@ -342,6 +279,62 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "FC Alverca x Gil Vicente - 19/12 18:00 - SportTV 2",
       "pubDate": "Sat, 19 Dec 2026 18:00:00",
+      "guid": ""
+    },
+    {
+      "title": "FC Porto (Basket) x UD Oliveirense (Basket) - 19/12 18:00 - PortoCanal",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "FC Porto (Basket) x UD Oliveirense (Basket) - 19/12 18:00 - PortoCanal",
+      "pubDate": "Sat, 19 Dec 2026 18:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Sporting (Voleibol) x Benfica (Voleibol) - 19/12 18:00 - SportingTv",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Sporting (Voleibol) x Benfica (Voleibol) - 19/12 18:00 - SportingTv",
+      "pubDate": "Sat, 19 Dec 2026 18:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Roma x Juventus - 19/12 19:45 - SportTV 3",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Roma x Juventus - 19/12 19:45 - SportTV 3",
+      "pubDate": "Sat, 19 Dec 2026 19:45:00",
+      "guid": ""
+    },
+    {
+      "title": "SC Braga (Feminino) x Vitória SC (Feminino) - 19/12 20:00 - Canal11",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "SC Braga (Feminino) x Vitória SC (Feminino) - 19/12 20:00 - Canal11",
+      "pubDate": "Sat, 19 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Barcelona x Real Sociedad - 19/12 20:00 - DAZN 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Barcelona x Real Sociedad - 19/12 20:00 - DAZN 1",
+      "pubDate": "Sat, 19 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "FC Arouca x Casa Pia AC - 19/12 20:30 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "FC Arouca x Casa Pia AC - 19/12 20:30 - SportTV 1",
+      "pubDate": "Sat, 19 Dec 2026 20:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Sporting (Futsal  Jun.A S19) x Quinta dos Lombos (Futsal  Jun.A S19) - 19/12 21:30 - SportingTv",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Sporting (Futsal  Jun.A S19) x Quinta dos Lombos (Futsal  Jun.A S19) - 19/12 21:30 - SportingTv",
+      "pubDate": "Sat, 19 Dec 2026 21:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Charlotte Hornets (Basket) x Portland Trail Blazers (Basket) - 19/12 23:00 - SportTV 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Charlotte Hornets (Basket) x Portland Trail Blazers (Basket) - 19/12 23:00 - SportTV 2",
+      "pubDate": "Sat, 19 Dec 2026 23:00:00",
       "guid": ""
     }
   ]

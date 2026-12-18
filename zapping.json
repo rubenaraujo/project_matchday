@@ -1,13 +1,6 @@
 {
-  "generated": "2026-12-18T07:58:43+00:00",
+  "generated": "2026-12-18T14:54:33+00:00",
   "items": [
-    {
-      "title": "Portugal (S16) x Itália (S16) - 18/12 11:00 - Canal11",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Portugal (S16) x Itália (S16) - 18/12 11:00 - Canal11",
-      "pubDate": "Fri, 18 Dec 2026 11:00:00",
-      "guid": ""
-    },
     {
       "title": "Kasimpasa x Fenerbahçe - 18/12 17:00 - SportTV 2",
       "link": "http://www.zerozero.pt/zapping",
@@ -82,13 +75,6 @@
       "title": "Belenenses x Vitória Sernache - 19/12 11:00 - Canal11",
       "link": "http://www.zerozero.pt/zapping",
       "description": "Belenenses x Vitória Sernache - 19/12 11:00 - Canal11",
-      "pubDate": "Sat, 19 Dec 2026 11:00:00",
-      "guid": ""
-    },
-    {
-      "title": "FC Porto (Jun.A S19) x SC Braga (Jun.A S19) - 19/12 11:00 - PortoCanal",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "FC Porto (Jun.A S19) x SC Braga (Jun.A S19) - 19/12 11:00 - PortoCanal",
       "pubDate": "Sat, 19 Dec 2026 11:00:00",
       "guid": ""
     },
@@ -240,6 +226,13 @@
       "guid": ""
     },
     {
+      "title": "Benfica (Andebol) x ABC (Andebol) - 19/12 17:00 - BTv",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Benfica (Andebol) x ABC (Andebol) - 19/12 17:00 - BTv",
+      "pubDate": "Sat, 19 Dec 2026 17:00:00",
+      "guid": ""
+    },
+    {
       "title": "Liverpool x Tottenham - 19/12 17:30 - DAZN 1",
       "link": "http://www.zerozero.pt/zapping",
       "description": "Liverpool x Tottenham - 19/12 17:30 - DAZN 1",
@@ -282,6 +275,20 @@
       "guid": ""
     },
     {
+      "title": "AD Carvalhos (Andebol) x Sporting (Andebol) - 19/12 18:00 - SportingTv",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "AD Carvalhos (Andebol) x Sporting (Andebol) - 19/12 18:00 - SportingTv",
+      "pubDate": "Sat, 19 Dec 2026 18:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Águas Santas (Andebol) x GC Santo Tirso (Andebol) - 19/12 18:30 - AndebolTV",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Águas Santas (Andebol) x GC Santo Tirso (Andebol) - 19/12 18:30 - AndebolTV",
+      "pubDate": "Sat, 19 Dec 2026 18:30:00",
+      "guid": ""
+    },
+    {
       "title": "Roma x Juventus - 19/12 19:45 - SportTV 3",
       "link": "http://www.zerozero.pt/zapping",
       "description": "Roma x Juventus - 19/12 19:45 - SportTV 3",
@@ -310,24 +317,17 @@
       "guid": ""
     },
     {
+      "title": "Vitória SC (Andebol) x Póvoa AC (Andebol) - 19/12 21:00 - AndebolTV",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Vitória SC (Andebol) x Póvoa AC (Andebol) - 19/12 21:00 - AndebolTV",
+      "pubDate": "Sat, 19 Dec 2026 21:00:00",
+      "guid": ""
+    },
+    {
       "title": "Sporting (Futsal  Jun.A S19) x Quinta dos Lombos (Futsal  Jun.A S19) - 19/12 21:30 - SportingTv",
       "link": "http://www.zerozero.pt/zapping",
       "description": "Sporting (Futsal  Jun.A S19) x Quinta dos Lombos (Futsal  Jun.A S19) - 19/12 21:30 - SportingTv",
       "pubDate": "Sat, 19 Dec 2026 21:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Charlotte Hornets (Basket) x Portland Trail Blazers (Basket) - 19/12 23:00 - SportTV 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Charlotte Hornets (Basket) x Portland Trail Blazers (Basket) - 19/12 23:00 - SportTV 2",
-      "pubDate": "Sat, 19 Dec 2026 23:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Buffalo Bills (Fut. Americano) x Chicago Bears (Fut. Americano) - 20/12 01:20 - DAZN 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Buffalo Bills (Fut. Americano) x Chicago Bears (Fut. Americano) - 20/12 01:20 - DAZN 1",
-      "pubDate": "Sun, 20 Dec 2026 01:20:00",
       "guid": ""
     }
   ]

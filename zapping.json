@@ -1,20 +1,6 @@
 {
-  "generated": "2026-12-18T01:20:52+00:00",
+  "generated": "2026-12-18T07:58:43+00:00",
   "items": [
-    {
-      "title": "Los Angeles Chargers (Fut. Americano) x San Francisco 49ers (Fut. Americano) - 18/12 01:15 - DAZN 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Los Angeles Chargers (Fut. Americano) x San Francisco 49ers (Fut. Americano) - 18/12 01:15 - DAZN 1",
-      "pubDate": "Fri, 18 Dec 2026 01:15:00",
-      "guid": ""
-    },
-    {
-      "title": "Denver Nuggets (Basket) x Atlanta Hawks (Basket) - 18/12 02:00 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Denver Nuggets (Basket) x Atlanta Hawks (Basket) - 18/12 02:00 - SportTV 1",
-      "pubDate": "Fri, 18 Dec 2026 02:00:00",
-      "guid": ""
-    },
     {
       "title": "Portugal (S16) x Itália (S16) - 18/12 11:00 - Canal11",
       "link": "http://www.zerozero.pt/zapping",
@@ -335,6 +321,13 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Charlotte Hornets (Basket) x Portland Trail Blazers (Basket) - 19/12 23:00 - SportTV 2",
       "pubDate": "Sat, 19 Dec 2026 23:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Buffalo Bills (Fut. Americano) x Chicago Bears (Fut. Americano) - 20/12 01:20 - DAZN 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Buffalo Bills (Fut. Americano) x Chicago Bears (Fut. Americano) - 20/12 01:20 - DAZN 1",
+      "pubDate": "Sun, 20 Dec 2026 01:20:00",
       "guid": ""
     }
   ]

@@ -1,20 +1,6 @@
 {
-  "generated": "2026-12-20T01:46:08+00:00",
+  "generated": "2026-12-20T07:51:37+00:00",
   "items": [
-    {
-      "title": "Buffalo Bills (Fut. Americano) x Chicago Bears (Fut. Americano) - 20/12 01:20 - DAZN 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Buffalo Bills (Fut. Americano) x Chicago Bears (Fut. Americano) - 20/12 01:20 - DAZN 1",
-      "pubDate": "Sun, 20 Dec 2026 01:20:00",
-      "guid": ""
-    },
-    {
-      "title": "Denver Nuggets (Basket) x LA Lakers (Basket) - 20/12 02:00 - SportTV 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Denver Nuggets (Basket) x LA Lakers (Basket) - 20/12 02:00 - SportTV 2",
-      "pubDate": "Sun, 20 Dec 2026 02:00:00",
-      "guid": ""
-    },
     {
       "title": "FC Vizela x FC Penafiel - 20/12 11:00 - SportTV 1",
       "link": "http://www.zerozero.pt/zapping",
@@ -314,6 +300,27 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Deportivo x Real Madrid - 20/12 20:00 - DAZN 1",
       "pubDate": "Sun, 20 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Santa Clara x Vitória SC - 20/12 20:30 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Santa Clara x Vitória SC - 20/12 20:30 - SportTV 1",
+      "pubDate": "Sun, 20 Dec 2026 20:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Memphis Grizzlies (Basket) x Phoenix Suns (Basket) - 20/12 21:00 - SportTV 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Memphis Grizzlies (Basket) x Phoenix Suns (Basket) - 20/12 21:00 - SportTV 2",
+      "pubDate": "Sun, 20 Dec 2026 21:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Los Angeles Rams (Fut. Americano) x Dallas Cowboys (Fut. Americano) - 20/12 21:25 - DAZN 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Los Angeles Rams (Fut. Americano) x Dallas Cowboys (Fut. Americano) - 20/12 21:25 - DAZN 2",
+      "pubDate": "Sun, 20 Dec 2026 21:25:00",
       "guid": ""
     }
   ]

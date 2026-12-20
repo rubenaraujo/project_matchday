@@ -1,118 +1,6 @@
 {
-  "generated": "2026-12-20T19:13:11+00:00",
+  "generated": "2026-12-20T23:18:25+00:00",
   "items": [
-    {
-      "title": "Alavés x Elche CF - 20/12 17:30 - DAZN 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Alavés x Elche CF - 20/12 17:30 - DAZN 2",
-      "pubDate": "Sun, 20 Dec 2026 17:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Est. Amadora x Marítimo - 20/12 18:00 - SportTV 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Est. Amadora x Marítimo - 20/12 18:00 - SportTV 2",
-      "pubDate": "Sun, 20 Dec 2026 18:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Torreense x Feirense - 20/12 18:00 - SportTV 3",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Torreense x Feirense - 20/12 18:00 - SportTV 3",
-      "pubDate": "Sun, 20 Dec 2026 18:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Benfica (Feminino) x Valadares Gaia (Feminino) - 20/12 18:00 - Canal11",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Benfica (Feminino) x Valadares Gaia (Feminino) - 20/12 18:00 - Canal11",
-      "pubDate": "Sun, 20 Dec 2026 18:00:00",
-      "guid": ""
-    },
-    {
-      "title": "SC Espinho (Voleibol) x Sporting (Voleibol) - 20/12 18:00 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "SC Espinho (Voleibol) x Sporting (Voleibol) - 20/12 18:00 - SportTV 1",
-      "pubDate": "Sun, 20 Dec 2026 18:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Schalke 04 x Borussia M´gladbach - 20/12 18:30 - DAZN 3",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Schalke 04 x Borussia M´gladbach - 20/12 18:30 - DAZN 3",
-      "pubDate": "Sun, 20 Dec 2026 18:30:00",
-      "guid": ""
-    },
-    {
-      "title": "PSV x Zwolle - 20/12 19:00 - DAZN 4",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "PSV x Zwolle - 20/12 19:00 - DAZN 4",
-      "pubDate": "Sun, 20 Dec 2026 19:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Atalanta x Napoli - 20/12 19:45 - SportTV 4",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Atalanta x Napoli - 20/12 19:45 - SportTV 4",
-      "pubDate": "Sun, 20 Dec 2026 19:45:00",
-      "guid": ""
-    },
-    {
-      "title": "UPVN (Futsal) x Portimonense (Futsal) - 20/12 20:00 - C11 Stream",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "UPVN (Futsal) x Portimonense (Futsal) - 20/12 20:00 - C11 Stream",
-      "pubDate": "Sun, 20 Dec 2026 20:00:00",
-      "guid": ""
-    },
-    {
-      "title": "SC Braga (Futsal) x Leões Porto Salvo (Futsal) - 20/12 20:00 - Canal11",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "SC Braga (Futsal) x Leões Porto Salvo (Futsal) - 20/12 20:00 - Canal11",
-      "pubDate": "Sun, 20 Dec 2026 20:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Eléctrico (Futsal) x AD Fundão (Futsal) - 20/12 20:00 - C11 Stream",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Eléctrico (Futsal) x AD Fundão (Futsal) - 20/12 20:00 - C11 Stream",
-      "pubDate": "Sun, 20 Dec 2026 20:00:00",
-      "guid": ""
-    },
-    {
-      "title": "FC Famalicão (Futsal) x Torreense (Futsal) - 20/12 20:00 - C11 Stream",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "FC Famalicão (Futsal) x Torreense (Futsal) - 20/12 20:00 - C11 Stream",
-      "pubDate": "Sun, 20 Dec 2026 20:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Rio Ave (Futsal) x Sporting (Futsal) - 20/12 20:00 - SportTV 6",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Rio Ave (Futsal) x Sporting (Futsal) - 20/12 20:00 - SportTV 6",
-      "pubDate": "Sun, 20 Dec 2026 20:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Ferreira do Zêzere (Futsal) x Benfica (Futsal) - 20/12 20:00 - SportTV 7",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Ferreira do Zêzere (Futsal) x Benfica (Futsal) - 20/12 20:00 - SportTV 7",
-      "pubDate": "Sun, 20 Dec 2026 20:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Deportivo x Real Madrid - 20/12 20:00 - DAZN 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Deportivo x Real Madrid - 20/12 20:00 - DAZN 1",
-      "pubDate": "Sun, 20 Dec 2026 20:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Santa Clara x Vitória SC - 20/12 20:30 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Santa Clara x Vitória SC - 20/12 20:30 - SportTV 1",
-      "pubDate": "Sun, 20 Dec 2026 20:30:00",
-      "guid": ""
-    },
     {
       "title": "Memphis Grizzlies (Basket) x Phoenix Suns (Basket) - 20/12 21:00 - SportTV 2",
       "link": "http://www.zerozero.pt/zapping",
@@ -167,6 +55,20 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Toronto Maple Leafs (Hóquei no Gelo  Seniores) x Washington Capitals (Hóquei no Gelo  Seniores) - 21/12 19:00 - SportTV 3",
       "pubDate": "Mon, 21 Dec 2026 19:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Celta de Vigo (B) x Eldense - 21/12 19:30 - DAZN 3",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Celta de Vigo (B) x Eldense - 21/12 19:30 - DAZN 3",
+      "pubDate": "Mon, 21 Dec 2026 19:30:00",
+      "guid": ""
+    },
+    {
+      "title": "O Elvas x At. Malveira - 21/12 19:45 - Canal11",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "O Elvas x At. Malveira - 21/12 19:45 - Canal11",
+      "pubDate": "Mon, 21 Dec 2026 19:45:00",
       "guid": ""
     },
     {
@@ -265,6 +167,90 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Portimonense x Lusitânia de Lourosa - 23/12 18:00 - SportTV +",
       "pubDate": "Wed, 23 Dec 2026 18:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Reyer Venezia (Basket) x Maxima Roma (Basket) - 23/12 19:00 - SportTV 3",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Reyer Venezia (Basket) x Maxima Roma (Basket) - 23/12 19:00 - SportTV 3",
+      "pubDate": "Wed, 23 Dec 2026 19:00:00",
+      "guid": ""
+    },
+    {
+      "title": "CD Tondela x Benfica - 23/12 20:15 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "CD Tondela x Benfica - 23/12 20:15 - SportTV 1",
+      "pubDate": "Wed, 23 Dec 2026 20:15:00",
+      "guid": ""
+    },
+    {
+      "title": "New York Knicks (Basket) x San Antonio Spurs (Basket) - 25/12 17:00 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "New York Knicks (Basket) x San Antonio Spurs (Basket) - 25/12 17:00 - SportTV 1",
+      "pubDate": "Fri, 25 Dec 2026 17:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Chicago Bears (Fut. Americano) x Green Bay Packers (Fut. Americano) - 25/12 18:00 - Netflix",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Chicago Bears (Fut. Americano) x Green Bay Packers (Fut. Americano) - 25/12 18:00 - Netflix",
+      "pubDate": "Fri, 25 Dec 2026 18:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Boston Celtics (Basket) x Miami Heat (Basket) - 25/12 19:30 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Boston Celtics (Basket) x Miami Heat (Basket) - 25/12 19:30 - SportTV 1",
+      "pubDate": "Fri, 25 Dec 2026 19:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Denver Broncos (Fut. Americano) x Buffalo Bills (Fut. Americano) - 25/12 21:30 - Netflix",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Denver Broncos (Fut. Americano) x Buffalo Bills (Fut. Americano) - 25/12 21:30 - Netflix",
+      "pubDate": "Fri, 25 Dec 2026 21:30:00",
+      "guid": ""
+    },
+    {
+      "title": "LA Lakers (Basket) x Philadelphia 76ers (Basket) - 25/12 22:00 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "LA Lakers (Basket) x Philadelphia 76ers (Basket) - 25/12 22:00 - SportTV 1",
+      "pubDate": "Fri, 25 Dec 2026 22:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Minnesota Timberwolves (Basket) x Oklahoma City Thunder (Basket) - 26/12 01:00 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Minnesota Timberwolves (Basket) x Oklahoma City Thunder (Basket) - 26/12 01:00 - SportTV 1",
+      "pubDate": "Sat, 26 Dec 2026 01:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Golden State Warriors (Basket) x Denver Nuggets (Basket) - 26/12 03:30 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Golden State Warriors (Basket) x Denver Nuggets (Basket) - 26/12 03:30 - SportTV 1",
+      "pubDate": "Sat, 26 Dec 2026 03:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Sheffield United x Middlesbrough - 26/12 12:30 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Sheffield United x Middlesbrough - 26/12 12:30 - SportTV 1",
+      "pubDate": "Sat, 26 Dec 2026 12:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Aston Villa x Leeds United - 26/12 12:30 - DAZN 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Aston Villa x Leeds United - 26/12 12:30 - DAZN 1",
+      "pubDate": "Sat, 26 Dec 2026 12:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Blackburn Rovers x Birmingham City - 26/12 15:00 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Blackburn Rovers x Birmingham City - 26/12 15:00 - SportTV 1",
+      "pubDate": "Sat, 26 Dec 2026 15:00:00",
       "guid": ""
     }
   ]

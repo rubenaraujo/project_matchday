@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T05:07:13+00:00",
+  "generated": "2026-12-21T14:51:05+00:00",
   "items": [
     {
       "title": "Al-Riyadh x Al-Hilal - 21/12 14:45 - SportTV 1",
@@ -16,6 +16,13 @@
       "guid": ""
     },
     {
+      "title": "Al-Ittihad Jeddah x Al-Shabab - 21/12 17:00 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Al-Ittihad Jeddah x Al-Shabab - 21/12 17:00 - SportTV 1",
+      "pubDate": "Mon, 21 Dec 2026 17:00:00",
+      "guid": ""
+    },
+    {
       "title": "Rio Ave x Benfica - 21/12 18:45 - SportTV 2",
       "link": "http://www.zerozero.pt/zapping",
       "description": "Rio Ave x Benfica - 21/12 18:45 - SportTV 2",
@@ -26,6 +33,13 @@
       "title": "Toronto Maple Leafs (Hóquei no Gelo  Seniores) x Washington Capitals (Hóquei no Gelo  Seniores) - 21/12 19:00 - SportTV 3",
       "link": "http://www.zerozero.pt/zapping",
       "description": "Toronto Maple Leafs (Hóquei no Gelo  Seniores) x Washington Capitals (Hóquei no Gelo  Seniores) - 21/12 19:00 - SportTV 3",
+      "pubDate": "Mon, 21 Dec 2026 19:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Sporting (Andebol) x Marítimo (Andebol) - 21/12 19:00 - SportingTv",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Sporting (Andebol) x Marítimo (Andebol) - 21/12 19:00 - SportingTv",
       "pubDate": "Mon, 21 Dec 2026 19:00:00",
       "guid": ""
     },
@@ -72,6 +86,13 @@
       "guid": ""
     },
     {
+      "title": "Gil Vicente (S23) x Benfica (S23) - 22/12 15:00 - BTv",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Gil Vicente (S23) x Benfica (S23) - 22/12 15:00 - BTv",
+      "pubDate": "Tue, 22 Dec 2026 15:00:00",
+      "guid": ""
+    },
+    {
       "title": "FC Porto (B) x Sporting - 22/12 18:00 - PortoCanal",
       "link": "http://www.zerozero.pt/zapping",
       "description": "FC Porto (B) x Sporting - 22/12 18:00 - PortoCanal",
@@ -107,9 +128,9 @@
       "guid": ""
     },
     {
-      "title": "HC Braga (Hóquei) x FC Porto (Hóquei) - 22/12 21:00 - PortoCanal",
+      "title": "HC Braga (Hóquei) x FC Porto (Hóquei) - 22/12 21:00 - FPP TV",
       "link": "http://www.zerozero.pt/zapping",
-      "description": "HC Braga (Hóquei) x FC Porto (Hóquei) - 22/12 21:00 - PortoCanal",
+      "description": "HC Braga (Hóquei) x FC Porto (Hóquei) - 22/12 21:00 - FPP TV",
       "pubDate": "Tue, 22 Dec 2026 21:00:00",
       "guid": ""
     },
@@ -125,6 +146,20 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Golden State Warriors (Basket) x Dallas Mavericks (Basket) - 23/12 03:30 - SportTV 1",
       "pubDate": "Wed, 23 Dec 2026 03:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Absheron Lions (Basket) x Benfica (Basket) - 23/12 13:00 - BTv",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Absheron Lions (Basket) x Benfica (Basket) - 23/12 13:00 - BTv",
+      "pubDate": "Wed, 23 Dec 2026 13:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Wiliete de Benguela x Petro de Luanda - 23/12 15:00 - ABola TV",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Wiliete de Benguela x Petro de Luanda - 23/12 15:00 - ABola TV",
+      "pubDate": "Wed, 23 Dec 2026 15:00:00",
       "guid": ""
     },
     {
@@ -146,6 +181,20 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Reyer Venezia (Basket) x Maxima Roma (Basket) - 23/12 19:00 - SportTV 3",
       "pubDate": "Wed, 23 Dec 2026 19:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Póvoa AC (Andebol) x Águas Santas (Andebol) - 23/12 19:30 - ABola TV",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Póvoa AC (Andebol) x Águas Santas (Andebol) - 23/12 19:30 - ABola TV",
+      "pubDate": "Wed, 23 Dec 2026 19:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Sporting (Basket) x Esenler Erokspor (Basket) - 23/12 19:30 - SportingTv",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Sporting (Basket) x Esenler Erokspor (Basket) - 23/12 19:30 - SportingTv",
+      "pubDate": "Wed, 23 Dec 2026 19:30:00",
       "guid": ""
     },
     {
@@ -300,27 +349,6 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "GD Chaves x Torreense - 27/12 11:00 - SportTV 1",
       "pubDate": "Sun, 27 Dec 2026 11:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Hearts x Hibernian - 27/12 12:00 - SportTV 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Hearts x Hibernian - 27/12 12:00 - SportTV 2",
-      "pubDate": "Sun, 27 Dec 2026 12:00:00",
-      "guid": ""
-    },
-    {
-      "title": "AFS x FC Porto - 27/12 14:00 - SportTV +",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "AFS x FC Porto - 27/12 14:00 - SportTV +",
-      "pubDate": "Sun, 27 Dec 2026 14:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Coventry City x Chelsea - 27/12 14:00 - DAZN 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Coventry City x Chelsea - 27/12 14:00 - DAZN 1",
-      "pubDate": "Sun, 27 Dec 2026 14:00:00",
       "guid": ""
     }
   ]

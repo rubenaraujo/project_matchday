@@ -1,24 +1,31 @@
 {
-  "generated": "2026-12-21T22:28:10+00:00",
+  "generated": "2026-12-22T03:45:42+00:00",
   "items": [
-    {
-      "title": "FC Famalicão x FC Porto - 21/12 20:45 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "FC Famalicão x FC Porto - 21/12 20:45 - SportTV 1",
-      "pubDate": "Mon, 21 Dec 2026 20:45:00",
-      "guid": ""
-    },
-    {
-      "title": "Charlotte Hornets (Basket) x Philadelphia 76ers (Basket) - 22/12 00:00 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Charlotte Hornets (Basket) x Philadelphia 76ers (Basket) - 22/12 00:00 - SportTV 1",
-      "pubDate": "Tue, 22 Dec 2026 00:00:00",
-      "guid": ""
-    },
     {
       "title": "Gil Vicente (S23) x Benfica (S23) - 22/12 15:00 - BTv",
       "link": "http://www.zerozero.pt/zapping",
       "description": "Gil Vicente (S23) x Benfica (S23) - 22/12 15:00 - BTv",
+      "pubDate": "Tue, 22 Dec 2026 15:00:00",
+      "guid": ""
+    },
+    {
+      "title": "FC Felgueiras (S23) x Sporting (S23) - 22/12 15:00 - Canal11",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "FC Felgueiras (S23) x Sporting (S23) - 22/12 15:00 - Canal11",
+      "pubDate": "Tue, 22 Dec 2026 15:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Moreirense (S23) x UD Leiria (S23) - 22/12 15:00 - Canal11",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Moreirense (S23) x UD Leiria (S23) - 22/12 15:00 - Canal11",
+      "pubDate": "Tue, 22 Dec 2026 15:00:00",
+      "guid": ""
+    },
+    {
+      "title": "FC Famalicão (S23) x Académico (S23) - 22/12 15:00 - Canal11",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "FC Famalicão (S23) x Académico (S23) - 22/12 15:00 - Canal11",
       "pubDate": "Tue, 22 Dec 2026 15:00:00",
       "guid": ""
     },
@@ -58,9 +65,9 @@
       "guid": ""
     },
     {
-      "title": "HC Braga (Hóquei) x FC Porto (Hóquei) - 22/12 21:00 - FPP TV",
+      "title": "HC Braga (Hóquei) x FC Porto (Hóquei) - 22/12 21:00 - PortoCanal",
       "link": "http://www.zerozero.pt/zapping",
-      "description": "HC Braga (Hóquei) x FC Porto (Hóquei) - 22/12 21:00 - FPP TV",
+      "description": "HC Braga (Hóquei) x FC Porto (Hóquei) - 22/12 21:00 - PortoCanal",
       "pubDate": "Tue, 22 Dec 2026 21:00:00",
       "guid": ""
     },
@@ -132,6 +139,13 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "CD Tondela x Benfica - 23/12 20:15 - SportTV 1",
       "pubDate": "Wed, 23 Dec 2026 20:15:00",
+      "guid": ""
+    },
+    {
+      "title": "Philadelphia Eagles (Fut. Americano) x Houston Texans (Fut. Americano) - 25/12 01:15 - DAZN 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Philadelphia Eagles (Fut. Americano) x Houston Texans (Fut. Americano) - 25/12 01:15 - DAZN 1",
+      "pubDate": "Fri, 25 Dec 2026 01:15:00",
       "guid": ""
     },
     {
@@ -300,6 +314,34 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Coventry City x Chelsea - 27/12 14:00 - DAZN 1",
       "pubDate": "Sun, 27 Dec 2026 14:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Santa Clara x Est. Amadora - 27/12 15:30 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Santa Clara x Est. Amadora - 27/12 15:30 - SportTV 1",
+      "pubDate": "Sun, 27 Dec 2026 15:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Gondomar SC x SC Arcozelo - 27/12 15:30 - Youtube",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Gondomar SC x SC Arcozelo - 27/12 15:30 - Youtube",
+      "pubDate": "Sun, 27 Dec 2026 15:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Manchester United x Nottingham Forest - 27/12 16:30 - DAZN 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Manchester United x Nottingham Forest - 27/12 16:30 - DAZN 1",
+      "pubDate": "Sun, 27 Dec 2026 16:30:00",
+      "guid": ""
+    },
+    {
+      "title": "FC Felgueiras x Académica OAF - 27/12 18:00 - SportTV 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "FC Felgueiras x Académica OAF - 27/12 18:00 - SportTV 2",
+      "pubDate": "Sun, 27 Dec 2026 18:00:00",
       "guid": ""
     }
   ]

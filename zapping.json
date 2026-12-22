@@ -1,34 +1,6 @@
 {
-  "generated": "2026-12-22T11:16:35+00:00",
+  "generated": "2026-12-22T19:04:17+00:00",
   "items": [
-    {
-      "title": "Gil Vicente (S23) x Benfica (S23) - 22/12 15:00 - BTv",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Gil Vicente (S23) x Benfica (S23) - 22/12 15:00 - BTv",
-      "pubDate": "Tue, 22 Dec 2026 15:00:00",
-      "guid": ""
-    },
-    {
-      "title": "FC Felgueiras (S23) x Sporting (S23) - 22/12 15:00 - Canal11",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "FC Felgueiras (S23) x Sporting (S23) - 22/12 15:00 - Canal11",
-      "pubDate": "Tue, 22 Dec 2026 15:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Moreirense (S23) x UD Leiria (S23) - 22/12 15:00 - Canal11",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Moreirense (S23) x UD Leiria (S23) - 22/12 15:00 - Canal11",
-      "pubDate": "Tue, 22 Dec 2026 15:00:00",
-      "guid": ""
-    },
-    {
-      "title": "FC Famalicão (S23) x Académico (S23) - 22/12 15:00 - Canal11",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "FC Famalicão (S23) x Académico (S23) - 22/12 15:00 - Canal11",
-      "pubDate": "Tue, 22 Dec 2026 15:00:00",
-      "guid": ""
-    },
     {
       "title": "FC Porto (B) x Sporting - 22/12 18:00 - PortoCanal",
       "link": "http://www.zerozero.pt/zapping",
@@ -100,10 +72,10 @@
       "guid": ""
     },
     {
-      "title": "Al-Nassr x Al-Ahli Jeddah - 23/12 17:00 - SportTV 1",
+      "title": "Al-Ahli Jeddah x Al-Nassr - 23/12 16:00 - SportTV 1",
       "link": "http://www.zerozero.pt/zapping",
-      "description": "Al-Nassr x Al-Ahli Jeddah - 23/12 17:00 - SportTV 1",
-      "pubDate": "Wed, 23 Dec 2026 17:00:00",
+      "description": "Al-Ahli Jeddah x Al-Nassr - 23/12 16:00 - SportTV 1",
+      "pubDate": "Wed, 23 Dec 2026 16:00:00",
       "guid": ""
     },
     {
@@ -296,9 +268,9 @@
       "guid": ""
     },
     {
-      "title": "Hearts x Hibernian - 27/12 12:00 - SportTV 2",
+      "title": "Hearts x Hibernian - 27/12 12:00 - SportTV 3",
       "link": "http://www.zerozero.pt/zapping",
-      "description": "Hearts x Hibernian - 27/12 12:00 - SportTV 2",
+      "description": "Hearts x Hibernian - 27/12 12:00 - SportTV 3",
       "pubDate": "Sun, 27 Dec 2026 12:00:00",
       "guid": ""
     },
@@ -349,6 +321,34 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Crystal Palace x Arsenal - 27/12 19:00 - DAZN 1",
       "pubDate": "Sun, 27 Dec 2026 19:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Farense x Portimonense - 27/12 20:30 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Farense x Portimonense - 27/12 20:30 - SportTV 1",
+      "pubDate": "Sun, 27 Dec 2026 20:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Houston Rockets (Basket) x Oklahoma City Thunder (Basket) - 27/12 20:30 - SportTV 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Houston Rockets (Basket) x Oklahoma City Thunder (Basket) - 27/12 20:30 - SportTV 2",
+      "pubDate": "Sun, 27 Dec 2026 20:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Detroit Pistons (Basket) x Portland Trail Blazers (Basket) - 28/12 00:00 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Detroit Pistons (Basket) x Portland Trail Blazers (Basket) - 28/12 00:00 - SportTV 1",
+      "pubDate": "Mon, 28 Dec 2026 00:00:00",
+      "guid": ""
+    },
+    {
+      "title": "New Jersey Devils (Hóquei no Gelo  Seniores) x Boston Bruins (Hóquei no Gelo  Seniores) - 28/12 00:00 - SportTV 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "New Jersey Devils (Hóquei no Gelo  Seniores) x Boston Bruins (Hóquei no Gelo  Seniores) - 28/12 00:00 - SportTV 2",
+      "pubDate": "Mon, 28 Dec 2026 00:00:00",
       "guid": ""
     }
   ]

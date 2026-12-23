@@ -1,20 +1,6 @@
 {
-  "generated": "2026-12-23T18:59:27+00:00",
+  "generated": "2026-12-23T20:31:51+00:00",
   "items": [
-    {
-      "title": "FC Porto (Basket) x Baskets Bonn (Basket) - 23/12 17:30 - DAZN",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "FC Porto (Basket) x Baskets Bonn (Basket) - 23/12 17:30 - DAZN",
-      "pubDate": "Wed, 23 Dec 2026 17:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Portimonense x Lusitânia de Lourosa - 23/12 18:00 - SportTV +",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Portimonense x Lusitânia de Lourosa - 23/12 18:00 - SportTV +",
-      "pubDate": "Wed, 23 Dec 2026 18:00:00",
-      "guid": ""
-    },
     {
       "title": "Reyer Venezia (Basket) x Maxima Roma (Basket) - 23/12 19:00 - SportTV 3",
       "link": "http://www.zerozero.pt/zapping",
@@ -335,6 +321,20 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Denver Nuggets (Basket) x Minnesota Timberwolves (Basket) - 29/12 03:30 - SportTV 1",
       "pubDate": "Tue, 29 Dec 2026 03:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Fenerbahçe (Basket) x Panathinaikos (Basket) - 29/12 17:45 - SportTV 3",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Fenerbahçe (Basket) x Panathinaikos (Basket) - 29/12 17:45 - SportTV 3",
+      "pubDate": "Tue, 29 Dec 2026 17:45:00",
+      "guid": ""
+    },
+    {
+      "title": "FC Penafiel x Amarante FC - 29/12 18:00 - SportTV +",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "FC Penafiel x Amarante FC - 29/12 18:00 - SportTV +",
+      "pubDate": "Tue, 29 Dec 2026 18:00:00",
       "guid": ""
     }
   ]

@@ -200,6 +200,39 @@ def test_restore_b_teams_from_html_restores_b_designation_and_disambiguates_by_c
     assert items[1]['description'] == 'Benfica B x Sporting B - 30/12 18:00 - BTv'
 
 
+def test_restore_b_teams_from_ics_fallback():
+    from rss2json import parse_b_matches_from_ics, restore_b_teams
+
+    ics_sample = (
+        "BEGIN:VCALENDAR\r\n"
+        "BEGIN:VEVENT\r\n"
+        "DTSTART:20261223T201500Z\r\n"
+        "SUMMARY:CD Tondela - SL Benfica B\r\n"
+        "END:VEVENT\r\n"
+        "BEGIN:VEVENT\r\n"
+        "DTSTART:20261227T140000Z\r\n"
+        "SUMMARY:AFS - FC Porto B\r\n"
+        "END:VEVENT\r\n"
+        "BEGIN:VEVENT\r\n"
+        "DTSTART:20261230T180000Z\r\n"
+        "SUMMARY:SL Benfica B - Sporting CP B\r\n"
+        "END:VEVENT\r\n"
+        "END:VCALENDAR\r\n"
+    )
+    ics_matches = parse_b_matches_from_ics(ics_sample)
+    items = [
+        {'title': 'CD Tondela x Benfica - 23/12 20:15 - SportTV 1', 'description': 'CD Tondela x Benfica - 23/12 20:15 - SportTV 1'},
+        {'title': 'AFS x FC Porto - 27/12 14:00 - SportTV +', 'description': 'AFS x FC Porto - 27/12 14:00 - SportTV +'},
+        {'title': 'Benfica x Sporting - 30/12 18:00 - BTv', 'description': 'Benfica x Sporting - 30/12 18:00 - BTv'},
+    ]
+
+    restore_b_teams(items, [], ics_matches)
+
+    assert items[0]['description'] == 'CD Tondela x Benfica B - 23/12 20:15 - SportTV 1'
+    assert items[1]['description'] == 'AFS x FC Porto B - 27/12 14:00 - SportTV +'
+    assert items[2]['description'] == 'Benfica B x Sporting B - 30/12 18:00 - BTv'
+
+
 def test_logo_script_strips_b_team_suffix():
     from scripts.update_team_logos import team_names
 

@@ -17,6 +17,7 @@ jobs:
       - name: Download zapping.xml
         run: |
           curl --fail -L -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.0.0 Safari/537.36" -o zapping.xml https://www.zerozero.pt/rss/zapping.php
+          curl --fail -L -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.0.0 Safari/537.36" -o zapping.html https://www.zerozero.pt/zapping || true
       
       - name: Set up Python
         uses: actions/setup-python@v5

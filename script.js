@@ -49,13 +49,13 @@ function isFavorite(name) {
 }
 
 function getTeamLogo(fullName) {
-    // "Portugal (S19)" and "Benfica (Feminino)" use the logo of the base team.
+    // "Portugal (S19)", "Benfica (Feminino)" and "Benfica B" use the logo of the base team.
     const name = fullName.replace(/\s*\([^)]*\)\s*$/, '');
     const flag = state.nationalTeamFlags[name.toLowerCase()];
     if (flag) {
         return { url: `https://flagcdn.com/w40/${flag}.png`, isBadge: false };
     }
-    const badge = state.teamLogos[name];
+    const badge = state.teamLogos[name] || state.teamLogos[name.replace(/\s+B$/, '')];
     // Badges are stored in the repo (badges/*.png); a remote URL is a not yet downloaded one.
     return badge ? { url: /^https?:/.test(badge) ? badge + '/tiny' : badge, isBadge: true } : null;
 }

@@ -154,3 +154,54 @@ def test_cache_name_changes_only_when_a_static_file_changes(tmp_path):
     assert first == cache_name(str(tmp_path)) and first.startswith('matchday-')
     (tmp_path / 'script.js').write_text('b', encoding='utf-8')
     assert cache_name(str(tmp_path)) != first
+
+
+def test_restore_b_teams_from_html_restores_b_designation_and_disambiguates_by_channel():
+    from rss2json import parse_matches_from_html, restore_b_teams
+
+    html_sample = """
+    <table>
+      <tr>
+        <td><a href="/edicao_calendario.php?id_edicao=218295&data=2026-12-23 20:15:00">qua 23/12</a></td>
+        <td class="home"><a href="equipa.php?id=4336">CD Tondela<span class="small_faded"></span></a></td>
+        <td class="away"><a href="equipa.php?id=3563">Benfica B<span class="small_faded"></span></a></td>
+        <td><a class="tv" href="/zapping.php"><img title="SportTV 1" alt="SportTV 1"></a></td>
+      </tr>
+      <tr>
+        <td><a href="/edicao_calendario.php?id_edicao=218294&data=2026-12-30 18:00:00">qua 30/12</a></td>
+        <td class="home"><a href="equipa.php?id=4">Benfica<span class="small_faded"></span></a></td>
+        <td class="away"><a href="equipa.php?id=16">Sporting<span class="small_faded"></span></a></td>
+        <td><a class="tv" href="/zapping.php"><img title="SportTV 1" alt="SportTV 1"></a></td>
+      </tr>
+      <tr>
+        <td><a href="/edicao_calendario.php?id_edicao=218295&data=2026-12-30 18:00:00">qua 30/12</a></td>
+        <td class="home"><a href="equipa.php?id=3563">Benfica B<span class="small_faded"></span></a></td>
+        <td class="away"><a href="equipa.php?id=3660">Sporting B<span class="small_faded"></span></a></td>
+        <td><a class="tv" href="/zapping.php"><img title="BTv" alt="BTv"></a></td>
+      </tr>
+    </table>
+    """
+    html_matches = parse_matches_from_html(html_sample)
+    items = [
+        {
+            'title': 'CD Tondela x Benfica - 23/12 20:15 - SportTV 1',
+            'description': 'CD Tondela x Benfica - 23/12 20:15 - SportTV 1',
+        },
+        {
+            'title': 'Benfica x Sporting - 30/12 18:00 - BTv',
+            'description': 'Benfica x Sporting - 30/12 18:00 - BTv',
+        },
+    ]
+
+    restore_b_teams(items, html_matches)
+
+    assert items[0]['description'] == 'CD Tondela x Benfica B - 23/12 20:15 - SportTV 1'
+    assert items[0]['title'] == 'CD Tondela x Benfica B - 23/12 20:15 - SportTV 1'
+    assert items[1]['description'] == 'Benfica B x Sporting B - 30/12 18:00 - BTv'
+
+
+def test_logo_script_strips_b_team_suffix():
+    from scripts.update_team_logos import team_names
+
+    items = [{'description': 'CD Tondela x Benfica B - 23/12 20:15 - SportTV 1'}]
+    assert team_names(items) == {'CD Tondela', 'Benfica'}

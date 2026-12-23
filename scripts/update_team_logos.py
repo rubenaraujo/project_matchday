@@ -48,7 +48,7 @@ def load_excluded(path=PARSER_FILE):
 
 
 EXCLUDED = load_excluded()
-QUALIFIER = re.compile(r'\s*\([^)]*\)\s*$')
+QUALIFIER = re.compile(r'(?:\s*\([^)]*\)|\s+B)\s*$')
 KICKOFF = re.compile(r'(\d{2})/(\d{2}) (\d{2}:\d{2})')
 
 

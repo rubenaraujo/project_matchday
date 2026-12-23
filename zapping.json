@@ -1,20 +1,6 @@
 {
-  "generated": "2026-12-23T00:17:48+00:00",
+  "generated": "2026-12-23T07:00:28+00:00",
   "items": [
-    {
-      "title": "Oklahoma City Thunder (Basket) x Detroit Pistons (Basket) - 23/12 01:00 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Oklahoma City Thunder (Basket) x Detroit Pistons (Basket) - 23/12 01:00 - SportTV 1",
-      "pubDate": "Wed, 23 Dec 2026 01:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Golden State Warriors (Basket) x Dallas Mavericks (Basket) - 23/12 03:30 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Golden State Warriors (Basket) x Dallas Mavericks (Basket) - 23/12 03:30 - SportTV 1",
-      "pubDate": "Wed, 23 Dec 2026 03:30:00",
-      "guid": ""
-    },
     {
       "title": "Absheron Lions (Basket) x Benfica (Basket) - 23/12 13:00 - BTv",
       "link": "http://www.zerozero.pt/zapping",
@@ -261,6 +247,13 @@
       "guid": ""
     },
     {
+      "title": "Al-Nassr x Al Wasl - 27/12 16:00 - Canal11",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Al-Nassr x Al Wasl - 27/12 16:00 - Canal11",
+      "pubDate": "Sun, 27 Dec 2026 16:00:00",
+      "guid": ""
+    },
+    {
       "title": "Manchester United x Nottingham Forest - 27/12 16:30 - DAZN 1",
       "link": "http://www.zerozero.pt/zapping",
       "description": "Manchester United x Nottingham Forest - 27/12 16:30 - DAZN 1",
@@ -335,6 +328,20 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "FC Porto x Nacional - 28/12 20:45 - SportTV 1",
       "pubDate": "Mon, 28 Dec 2026 20:45:00",
+      "guid": ""
+    },
+    {
+      "title": "Boston Celtics (Basket) x Cleveland Cavaliers (Basket) - 29/12 01:00 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Boston Celtics (Basket) x Cleveland Cavaliers (Basket) - 29/12 01:00 - SportTV 1",
+      "pubDate": "Tue, 29 Dec 2026 01:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Denver Nuggets (Basket) x Minnesota Timberwolves (Basket) - 29/12 03:30 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Denver Nuggets (Basket) x Minnesota Timberwolves (Basket) - 29/12 03:30 - SportTV 1",
+      "pubDate": "Tue, 29 Dec 2026 03:30:00",
       "guid": ""
     }
   ]

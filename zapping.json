@@ -1,34 +1,6 @@
 {
-  "generated": "2026-12-23T20:31:51+00:00",
+  "generated": "2026-12-24T01:18:09+00:00",
   "items": [
-    {
-      "title": "Reyer Venezia (Basket) x Maxima Roma (Basket) - 23/12 19:00 - SportTV 3",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Reyer Venezia (Basket) x Maxima Roma (Basket) - 23/12 19:00 - SportTV 3",
-      "pubDate": "Wed, 23 Dec 2026 19:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Póvoa AC (Andebol) x Águas Santas (Andebol) - 23/12 19:30 - ABola TV",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Póvoa AC (Andebol) x Águas Santas (Andebol) - 23/12 19:30 - ABola TV",
-      "pubDate": "Wed, 23 Dec 2026 19:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Sporting (Basket) x Esenler Erokspor (Basket) - 23/12 19:30 - SportingTv",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Sporting (Basket) x Esenler Erokspor (Basket) - 23/12 19:30 - SportingTv",
-      "pubDate": "Wed, 23 Dec 2026 19:30:00",
-      "guid": ""
-    },
-    {
-      "title": "CD Tondela x Benfica B - 23/12 20:15 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "CD Tondela x Benfica B - 23/12 20:15 - SportTV 1",
-      "pubDate": "Wed, 23 Dec 2026 20:15:00",
-      "guid": ""
-    },
     {
       "title": "Philadelphia Eagles (Fut. Americano) x Houston Texans (Fut. Americano) - 25/12 01:15 - DAZN 1",
       "link": "http://www.zerozero.pt/zapping",
@@ -335,6 +307,48 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "FC Penafiel x Amarante FC - 29/12 18:00 - SportTV +",
       "pubDate": "Tue, 29 Dec 2026 18:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Wrexham x Blackburn Rovers - 29/12 18:00 - SportTV 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Wrexham x Blackburn Rovers - 29/12 18:00 - SportTV 2",
+      "pubDate": "Tue, 29 Dec 2026 18:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Casa Pia AC x FC Famalicão - 29/12 18:45 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Casa Pia AC x FC Famalicão - 29/12 18:45 - SportTV 1",
+      "pubDate": "Tue, 29 Dec 2026 18:45:00",
+      "guid": ""
+    },
+    {
+      "title": "FC Porto (Basket) x CA Queluz (Basket) - 29/12 20:00 - PortoCanal",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "FC Porto (Basket) x CA Queluz (Basket) - 29/12 20:00 - PortoCanal",
+      "pubDate": "Tue, 29 Dec 2026 20:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Southampton x West Ham - 29/12 20:15 - SportTV 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Southampton x West Ham - 29/12 20:15 - SportTV 2",
+      "pubDate": "Tue, 29 Dec 2026 20:15:00",
+      "guid": ""
+    },
+    {
+      "title": "Benfica x Sporting - 29/12 20:45 - BTv",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Benfica x Sporting - 29/12 20:45 - BTv",
+      "pubDate": "Tue, 29 Dec 2026 20:45:00",
+      "guid": ""
+    },
+    {
+      "title": "Dallas Mavericks (Basket) x Miami Heat (Basket) - 30/12 01:00 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Dallas Mavericks (Basket) x Miami Heat (Basket) - 30/12 01:00 - SportTV 1",
+      "pubDate": "Wed, 30 Dec 2026 01:00:00",
       "guid": ""
     }
   ]

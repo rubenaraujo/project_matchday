@@ -1,13 +1,6 @@
 {
-  "generated": "2026-12-25T02:20:19+00:00",
+  "generated": "2026-12-25T10:08:33+00:00",
   "items": [
-    {
-      "title": "Philadelphia Eagles (Fut. Americano) x Houston Texans (Fut. Americano) - 25/12 01:15 - DAZN 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Philadelphia Eagles (Fut. Americano) x Houston Texans (Fut. Americano) - 25/12 01:15 - DAZN 1",
-      "pubDate": "Fri, 25 Dec 2026 01:15:00",
-      "guid": ""
-    },
     {
       "title": "New York Knicks (Basket) x San Antonio Spurs (Basket) - 25/12 17:00 - SportTV 1",
       "link": "http://www.zerozero.pt/zapping",
@@ -349,6 +342,13 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Southampton x West Ham - 29/12 20:15 - SportTV 2",
       "pubDate": "Tue, 29 Dec 2026 20:15:00",
+      "guid": ""
+    },
+    {
+      "title": "Benfica x Sporting - 29/12 20:45 - BTv",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Benfica x Sporting - 29/12 20:45 - BTv",
+      "pubDate": "Tue, 29 Dec 2026 20:45:00",
       "guid": ""
     }
   ]

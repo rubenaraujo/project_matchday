@@ -1,69 +1,6 @@
 {
-  "generated": "2026-12-26T16:11:06+00:00",
+  "generated": "2026-12-26T20:44:05+00:00",
   "items": [
-    {
-      "title": "Blackburn Rovers x Birmingham City - 26/12 15:00 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Blackburn Rovers x Birmingham City - 26/12 15:00 - SportTV 1",
-      "pubDate": "Sat, 26 Dec 2026 15:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Tottenham x Bournemouth - 26/12 15:00 - DAZN 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Tottenham x Bournemouth - 26/12 15:00 - DAZN 1",
-      "pubDate": "Sat, 26 Dec 2026 15:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Fulham x Brighton  Hove Albion - 26/12 15:00 - DAZN 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Fulham x Brighton  Hove Albion - 26/12 15:00 - DAZN 2",
-      "pubDate": "Sat, 26 Dec 2026 15:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Everton x Sunderland - 26/12 15:00 - DAZN 3",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Everton x Sunderland - 26/12 15:00 - DAZN 3",
-      "pubDate": "Sat, 26 Dec 2026 15:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Ipswich Town x Brentford - 26/12 15:00 - DAZN 4",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Ipswich Town x Brentford - 26/12 15:00 - DAZN 4",
-      "pubDate": "Sat, 26 Dec 2026 15:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Hull City x Liverpool - 26/12 17:30 - DAZN 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Hull City x Liverpool - 26/12 17:30 - DAZN 1",
-      "pubDate": "Sat, 26 Dec 2026 17:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Hull City x Liverpool - 26/12 17:30 - LiveModeTV",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Hull City x Liverpool - 26/12 17:30 - LiveModeTV",
-      "pubDate": "Sat, 26 Dec 2026 17:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Kilmarnock x Rangers - 26/12 17:45 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Kilmarnock x Rangers - 26/12 17:45 - SportTV 1",
-      "pubDate": "Sat, 26 Dec 2026 17:45:00",
-      "guid": ""
-    },
-    {
-      "title": "Benfica (Futsal  Jun.A S19) x CS São João (Futsal  Jun.A S19) - 26/12 19:00 - Canal11",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Benfica (Futsal  Jun.A S19) x CS São João (Futsal  Jun.A S19) - 26/12 19:00 - Canal11",
-      "pubDate": "Sat, 26 Dec 2026 19:00:00",
-      "guid": ""
-    },
     {
       "title": "Newcastle x Manchester City - 26/12 20:00 - DAZN 1",
       "link": "http://www.zerozero.pt/zapping",
@@ -335,6 +272,55 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Sacramento Kings (Basket) x Philadelphia 76ers (Basket) - 30/12 03:00 - SportTV 2",
       "pubDate": "Wed, 30 Dec 2026 03:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Cedevita Olimpija (Basket) x Aris (Basket) - 30/12 17:30 - SportTV 3",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Cedevita Olimpija (Basket) x Aris (Basket) - 30/12 17:30 - SportTV 3",
+      "pubDate": "Wed, 30 Dec 2026 17:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Benfica (B) x Sporting - 30/12 18:00 - BTv",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Benfica (B) x Sporting - 30/12 18:00 - BTv",
+      "pubDate": "Wed, 30 Dec 2026 18:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Feirense x CD Tondela - 30/12 18:00 - SportTV +",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Feirense x CD Tondela - 30/12 18:00 - SportTV +",
+      "pubDate": "Wed, 30 Dec 2026 18:00:00",
+      "guid": ""
+    },
+    {
+      "title": "UPVN (Futsal) x Benfica (Futsal) - 30/12 19:30 - SportTV 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "UPVN (Futsal) x Benfica (Futsal) - 30/12 19:30 - SportTV 2",
+      "pubDate": "Wed, 30 Dec 2026 19:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Fulham x Arsenal - 30/12 19:30 - DAZN 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Fulham x Arsenal - 30/12 19:30 - DAZN 2",
+      "pubDate": "Wed, 30 Dec 2026 19:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Manchester United x Sunderland - 30/12 19:30 - DAZN 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Manchester United x Sunderland - 30/12 19:30 - DAZN 1",
+      "pubDate": "Wed, 30 Dec 2026 19:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Dundee United x Celtic - 30/12 19:45 - SportTV 4",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Dundee United x Celtic - 30/12 19:45 - SportTV 4",
+      "pubDate": "Wed, 30 Dec 2026 19:45:00",
       "guid": ""
     }
   ]

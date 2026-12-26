@@ -1,20 +1,6 @@
 {
-  "generated": "2026-12-26T09:40:09+00:00",
+  "generated": "2026-12-26T16:11:06+00:00",
   "items": [
-    {
-      "title": "Sheffield United x Middlesbrough - 26/12 12:30 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Sheffield United x Middlesbrough - 26/12 12:30 - SportTV 1",
-      "pubDate": "Sat, 26 Dec 2026 12:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Aston Villa x Leeds United - 26/12 12:30 - DAZN 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Aston Villa x Leeds United - 26/12 12:30 - DAZN 1",
-      "pubDate": "Sat, 26 Dec 2026 12:30:00",
-      "guid": ""
-    },
     {
       "title": "Blackburn Rovers x Birmingham City - 26/12 15:00 - SportTV 1",
       "link": "http://www.zerozero.pt/zapping",
@@ -296,6 +282,20 @@
       "guid": ""
     },
     {
+      "title": "Tottenham x Brighton  Hove Albion - 29/12 19:30 - DAZN 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Tottenham x Brighton  Hove Albion - 29/12 19:30 - DAZN 2",
+      "pubDate": "Tue, 29 Dec 2026 19:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Hull City x Leeds United - 29/12 19:30 - DAZN 3",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Hull City x Leeds United - 29/12 19:30 - DAZN 3",
+      "pubDate": "Tue, 29 Dec 2026 19:30:00",
+      "guid": ""
+    },
+    {
       "title": "FC Porto (Basket) x CA Queluz (Basket) - 29/12 20:00 - PortoCanal",
       "link": "http://www.zerozero.pt/zapping",
       "description": "FC Porto (Basket) x CA Queluz (Basket) - 29/12 20:00 - PortoCanal",
@@ -306,6 +306,13 @@
       "title": "Southampton x West Ham - 29/12 20:15 - SportTV 2",
       "link": "http://www.zerozero.pt/zapping",
       "description": "Southampton x West Ham - 29/12 20:15 - SportTV 2",
+      "pubDate": "Tue, 29 Dec 2026 20:15:00",
+      "guid": ""
+    },
+    {
+      "title": "Everton x Manchester City - 29/12 20:15 - DAZN 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Everton x Manchester City - 29/12 20:15 - DAZN 1",
       "pubDate": "Tue, 29 Dec 2026 20:15:00",
       "guid": ""
     },
@@ -328,27 +335,6 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Sacramento Kings (Basket) x Philadelphia 76ers (Basket) - 30/12 03:00 - SportTV 2",
       "pubDate": "Wed, 30 Dec 2026 03:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Cedevita Olimpija (Basket) x Aris (Basket) - 30/12 17:30 - SportTV 3",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Cedevita Olimpija (Basket) x Aris (Basket) - 30/12 17:30 - SportTV 3",
-      "pubDate": "Wed, 30 Dec 2026 17:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Benfica (B) x Sporting - 30/12 18:00 - BTv",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Benfica (B) x Sporting - 30/12 18:00 - BTv",
-      "pubDate": "Wed, 30 Dec 2026 18:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Feirense x CD Tondela - 30/12 18:00 - SportTV +",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Feirense x CD Tondela - 30/12 18:00 - SportTV +",
-      "pubDate": "Wed, 30 Dec 2026 18:00:00",
       "guid": ""
     }
   ]

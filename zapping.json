@@ -1,41 +1,6 @@
 {
-  "generated": "2026-12-27T19:33:32+00:00",
+  "generated": "2026-12-27T23:38:54+00:00",
   "items": [
-    {
-      "title": "FC Felgueiras x Académica OAF - 27/12 18:00 - SportTV 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "FC Felgueiras x Académica OAF - 27/12 18:00 - SportTV 2",
-      "pubDate": "Sun, 27 Dec 2026 18:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Quinta dos Lombos (Futsal  Jun.A S19) x ADCR Caxinas Poça Barca (Futsal  Jun.A S19) - 27/12 18:00 - Canal11",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Quinta dos Lombos (Futsal  Jun.A S19) x ADCR Caxinas Poça Barca (Futsal  Jun.A S19) - 27/12 18:00 - Canal11",
-      "pubDate": "Sun, 27 Dec 2026 18:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Crystal Palace x Arsenal - 27/12 19:00 - DAZN 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Crystal Palace x Arsenal - 27/12 19:00 - DAZN 1",
-      "pubDate": "Sun, 27 Dec 2026 19:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Farense x Portimonense - 27/12 20:30 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Farense x Portimonense - 27/12 20:30 - SportTV 1",
-      "pubDate": "Sun, 27 Dec 2026 20:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Houston Rockets (Basket) x Oklahoma City Thunder (Basket) - 27/12 20:30 - SportTV 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Houston Rockets (Basket) x Oklahoma City Thunder (Basket) - 27/12 20:30 - SportTV 2",
-      "pubDate": "Sun, 27 Dec 2026 20:30:00",
-      "guid": ""
-    },
     {
       "title": "Kansas City Chiefs (Fut. Americano) x San Francisco 49ers (Fut. Americano) - 27/12 21:25 - DAZN 1",
       "link": "http://www.zerozero.pt/zapping",
@@ -324,6 +289,13 @@
       "guid": ""
     },
     {
+      "title": "Leeds United x Everton - 01/01 20:00 - DAZN 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Leeds United x Everton - 01/01 20:00 - DAZN 1",
+      "pubDate": "Fri, 01 Jan 2027 20:00:00",
+      "guid": ""
+    },
+    {
       "title": "Washington Wizards (Basket) x San Antonio Spurs (Basket) - 01/01 22:00 - SportTV 1",
       "link": "http://www.zerozero.pt/zapping",
       "description": "Washington Wizards (Basket) x San Antonio Spurs (Basket) - 01/01 22:00 - SportTV 1",
@@ -335,6 +307,34 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "FC Famalicão (Futsal) x Rio Ave (Futsal) - 02/01 11:00 - Canal11",
       "pubDate": "Sat, 02 Jan 2027 11:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Cagliari x Genoa - 02/01 11:30 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Cagliari x Genoa - 02/01 11:30 - SportTV 1",
+      "pubDate": "Sat, 02 Jan 2027 11:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Dundee FC x Dundee United - 02/01 12:30 - SportTV 3",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Dundee FC x Dundee United - 02/01 12:30 - SportTV 3",
+      "pubDate": "Sat, 02 Jan 2027 12:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Brighton  Hove Albion x Manchester United - 02/01 12:30 - DAZN 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Brighton  Hove Albion x Manchester United - 02/01 12:30 - DAZN 1",
+      "pubDate": "Sat, 02 Jan 2027 12:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Rayo Vallecano x Atlético de Madrid - 02/01 13:00 - DAZN 3",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Rayo Vallecano x Atlético de Madrid - 02/01 13:00 - DAZN 3",
+      "pubDate": "Sat, 02 Jan 2027 13:00:00",
       "guid": ""
     }
   ]

@@ -1,13 +1,6 @@
 {
-  "generated": "2026-12-26T20:44:05+00:00",
+  "generated": "2026-12-27T00:30:44+00:00",
   "items": [
-    {
-      "title": "Newcastle x Manchester City - 26/12 20:00 - DAZN 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Newcastle x Manchester City - 26/12 20:00 - DAZN 1",
-      "pubDate": "Sat, 26 Dec 2026 20:00:00",
-      "guid": ""
-    },
     {
       "title": "Brooklyn Nets (Basket) x New Orleans Pelicans (Basket) - 26/12 23:00 - SportTV 1",
       "link": "http://www.zerozero.pt/zapping",
@@ -321,6 +314,41 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Dundee United x Celtic - 30/12 19:45 - SportTV 4",
       "pubDate": "Wed, 30 Dec 2026 19:45:00",
+      "guid": ""
+    },
+    {
+      "title": "Estoril Praia x FC Alverca - 30/12 20:15 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Estoril Praia x FC Alverca - 30/12 20:15 - SportTV 1",
+      "pubDate": "Wed, 30 Dec 2026 20:15:00",
+      "guid": ""
+    },
+    {
+      "title": "Lusitânia de Lourosa x UD Leiria - 30/12 20:15 - SportTV 3",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Lusitânia de Lourosa x UD Leiria - 30/12 20:15 - SportTV 3",
+      "pubDate": "Wed, 30 Dec 2026 20:15:00",
+      "guid": ""
+    },
+    {
+      "title": "Aston Villa x Liverpool - 30/12 20:15 - DAZN 3",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Aston Villa x Liverpool - 30/12 20:15 - DAZN 3",
+      "pubDate": "Wed, 30 Dec 2026 20:15:00",
+      "guid": ""
+    },
+    {
+      "title": "Chicago Bulls (Basket) x Boston Celtics (Basket) - 31/12 01:00 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Chicago Bulls (Basket) x Boston Celtics (Basket) - 31/12 01:00 - SportTV 1",
+      "pubDate": "Thu, 31 Dec 2026 01:00:00",
+      "guid": ""
+    },
+    {
+      "title": "FC Felgueiras x Est. Amadora - 31/12 11:00 - Canal11",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "FC Felgueiras x Est. Amadora - 31/12 11:00 - Canal11",
+      "pubDate": "Thu, 31 Dec 2026 11:00:00",
       "guid": ""
     }
   ]

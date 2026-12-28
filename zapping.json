@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T05:52:45+00:00",
+  "generated": "2026-12-28T16:10:30+00:00",
   "items": [
     {
       "title": "Marítimo x SC Braga - 28/12 18:00 - SportTV 2",
@@ -128,6 +128,13 @@
       "guid": ""
     },
     {
+      "title": "Sporting (Basket Feminino) x GDR André de Resende (Basket Feminino) - 30/12 15:30 - SportingTv",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Sporting (Basket Feminino) x GDR André de Resende (Basket Feminino) - 30/12 15:30 - SportingTv",
+      "pubDate": "Wed, 30 Dec 2026 15:30:00",
+      "guid": ""
+    },
+    {
       "title": "Cedevita Olimpija (Basket) x Aris (Basket) - 30/12 17:30 - SportTV 3",
       "link": "http://www.zerozero.pt/zapping",
       "description": "Cedevita Olimpija (Basket) x Aris (Basket) - 30/12 17:30 - SportTV 3",
@@ -166,6 +173,13 @@
       "title": "Manchester United x Sunderland - 30/12 19:30 - DAZN 1",
       "link": "http://www.zerozero.pt/zapping",
       "description": "Manchester United x Sunderland - 30/12 19:30 - DAZN 1",
+      "pubDate": "Wed, 30 Dec 2026 19:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Sporting (Basket) x Benfica (Basket) - 30/12 19:30 - SportingTv",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Sporting (Basket) x Benfica (Basket) - 30/12 19:30 - SportingTv",
       "pubDate": "Wed, 30 Dec 2026 19:30:00",
       "guid": ""
     },
@@ -335,20 +349,6 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Liverpool x Coventry City - 02/01 15:00 - DAZN 2",
       "pubDate": "Sat, 02 Jan 2027 15:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Nottingham Forest x Fulham - 02/01 15:00 - DAZN 4",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Nottingham Forest x Fulham - 02/01 15:00 - DAZN 4",
-      "pubDate": "Sat, 02 Jan 2027 15:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Levante x Valencia CF - 02/01 15:15 - DAZN 3",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Levante x Valencia CF - 02/01 15:15 - DAZN 3",
-      "pubDate": "Sat, 02 Jan 2027 15:15:00",
       "guid": ""
     }
   ]

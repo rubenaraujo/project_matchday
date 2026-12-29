@@ -1,76 +1,6 @@
 {
-  "generated": "2026-12-29T17:04:00+00:00",
+  "generated": "2026-12-29T23:22:38+00:00",
   "items": [
-    {
-      "title": "Fenerbahçe (Basket) x Panathinaikos (Basket) - 29/12 17:45 - SportTV 3",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Fenerbahçe (Basket) x Panathinaikos (Basket) - 29/12 17:45 - SportTV 3",
-      "pubDate": "Tue, 29 Dec 2026 17:45:00",
-      "guid": ""
-    },
-    {
-      "title": "FC Penafiel x Amarante FC - 29/12 18:00 - SportTV +",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "FC Penafiel x Amarante FC - 29/12 18:00 - SportTV +",
-      "pubDate": "Tue, 29 Dec 2026 18:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Wrexham x Blackburn Rovers - 29/12 18:00 - SportTV 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Wrexham x Blackburn Rovers - 29/12 18:00 - SportTV 2",
-      "pubDate": "Tue, 29 Dec 2026 18:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Casa Pia AC x FC Famalicão - 29/12 18:45 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Casa Pia AC x FC Famalicão - 29/12 18:45 - SportTV 1",
-      "pubDate": "Tue, 29 Dec 2026 18:45:00",
-      "guid": ""
-    },
-    {
-      "title": "Tottenham x Brighton  Hove Albion - 29/12 19:30 - DAZN 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Tottenham x Brighton  Hove Albion - 29/12 19:30 - DAZN 2",
-      "pubDate": "Tue, 29 Dec 2026 19:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Hull City x Leeds United - 29/12 19:30 - DAZN 3",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Hull City x Leeds United - 29/12 19:30 - DAZN 3",
-      "pubDate": "Tue, 29 Dec 2026 19:30:00",
-      "guid": ""
-    },
-    {
-      "title": "FC Porto (Basket) x CA Queluz (Basket) - 29/12 20:00 - PortoCanal",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "FC Porto (Basket) x CA Queluz (Basket) - 29/12 20:00 - PortoCanal",
-      "pubDate": "Tue, 29 Dec 2026 20:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Southampton x West Ham - 29/12 20:15 - SportTV 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Southampton x West Ham - 29/12 20:15 - SportTV 2",
-      "pubDate": "Tue, 29 Dec 2026 20:15:00",
-      "guid": ""
-    },
-    {
-      "title": "Everton x Manchester City - 29/12 20:15 - DAZN 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Everton x Manchester City - 29/12 20:15 - DAZN 1",
-      "pubDate": "Tue, 29 Dec 2026 20:15:00",
-      "guid": ""
-    },
-    {
-      "title": "Benfica x Sporting - 29/12 20:45 - BTv",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Benfica x Sporting - 29/12 20:45 - BTv",
-      "pubDate": "Tue, 29 Dec 2026 20:45:00",
-      "guid": ""
-    },
     {
       "title": "Dallas Mavericks (Basket) x Miami Heat (Basket) - 30/12 01:00 - SportTV 1",
       "link": "http://www.zerozero.pt/zapping",
@@ -349,6 +279,27 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "SC Braga (Futsal) x AD Fundão (Futsal) - 02/01 16:45 - Canal11",
       "pubDate": "Sat, 02 Jan 2027 16:45:00",
+      "guid": ""
+    },
+    {
+      "title": "Roma x Frosinone - 02/01 17:00 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Roma x Frosinone - 02/01 17:00 - SportTV 1",
+      "pubDate": "Sat, 02 Jan 2027 17:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Atlético CP (Futsal Feminino) x GD Árvore (Futsal Feminino) - 02/01 17:00 - C11 Stream",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Atlético CP (Futsal Feminino) x GD Árvore (Futsal Feminino) - 02/01 17:00 - C11 Stream",
+      "pubDate": "Sat, 02 Jan 2027 17:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Bournemouth x Aston Villa - 02/01 17:30 - DAZN 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Bournemouth x Aston Villa - 02/01 17:30 - DAZN 1",
+      "pubDate": "Sat, 02 Jan 2027 17:30:00",
       "guid": ""
     }
   ]

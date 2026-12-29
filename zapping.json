@@ -1,20 +1,6 @@
 {
-  "generated": "2026-12-29T00:54:04+00:00",
+  "generated": "2026-12-29T08:01:09+00:00",
   "items": [
-    {
-      "title": "Boston Celtics (Basket) x Cleveland Cavaliers (Basket) - 29/12 01:00 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Boston Celtics (Basket) x Cleveland Cavaliers (Basket) - 29/12 01:00 - SportTV 1",
-      "pubDate": "Tue, 29 Dec 2026 01:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Denver Nuggets (Basket) x Minnesota Timberwolves (Basket) - 29/12 03:30 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Denver Nuggets (Basket) x Minnesota Timberwolves (Basket) - 29/12 03:30 - SportTV 1",
-      "pubDate": "Tue, 29 Dec 2026 03:30:00",
-      "guid": ""
-    },
     {
       "title": "Fenerbahçe (Basket) x Panathinaikos (Basket) - 29/12 17:45 - SportTV 3",
       "link": "http://www.zerozero.pt/zapping",
@@ -349,6 +335,20 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Brest x Marseille - 02/01 16:00 - SportTV 2",
       "pubDate": "Sat, 02 Jan 2027 16:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Nun´Álvares (Futsal Feminino) x Futsal Feijó (Futsal Feminino) - 02/01 16:00 - C11 Stream",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Nun´Álvares (Futsal Feminino) x Futsal Feijó (Futsal Feminino) - 02/01 16:00 - C11 Stream",
+      "pubDate": "Sat, 02 Jan 2027 16:00:00",
+      "guid": ""
+    },
+    {
+      "title": "SC Braga (Futsal) x AD Fundão (Futsal) - 02/01 16:45 - Canal11",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "SC Braga (Futsal) x AD Fundão (Futsal) - 02/01 16:45 - Canal11",
+      "pubDate": "Sat, 02 Jan 2027 16:45:00",
       "guid": ""
     }
   ]

@@ -1,34 +1,6 @@
 {
-  "generated": "2026-12-28T16:10:30+00:00",
+  "generated": "2026-12-29T00:54:04+00:00",
   "items": [
-    {
-      "title": "Marítimo x SC Braga - 28/12 18:00 - SportTV 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Marítimo x SC Braga - 28/12 18:00 - SportTV 2",
-      "pubDate": "Mon, 28 Dec 2026 18:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Gil Vicente x FC Arouca - 28/12 18:45 - SportTV 3",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Gil Vicente x FC Arouca - 28/12 18:45 - SportTV 3",
-      "pubDate": "Mon, 28 Dec 2026 18:45:00",
-      "guid": ""
-    },
-    {
-      "title": "Minnesota Wild (Hóquei no Gelo  Seniores) x Vegas Golden Knights (Hóquei no Gelo  Seniores) - 28/12 19:00 - SportTV 4",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Minnesota Wild (Hóquei no Gelo  Seniores) x Vegas Golden Knights (Hóquei no Gelo  Seniores) - 28/12 19:00 - SportTV 4",
-      "pubDate": "Mon, 28 Dec 2026 19:00:00",
-      "guid": ""
-    },
-    {
-      "title": "FC Porto x Nacional - 28/12 20:45 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "FC Porto x Nacional - 28/12 20:45 - SportTV 1",
-      "pubDate": "Mon, 28 Dec 2026 20:45:00",
-      "guid": ""
-    },
     {
       "title": "Boston Celtics (Basket) x Cleveland Cavaliers (Basket) - 29/12 01:00 - SportTV 1",
       "link": "http://www.zerozero.pt/zapping",
@@ -349,6 +321,34 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Liverpool x Coventry City - 02/01 15:00 - DAZN 2",
       "pubDate": "Sat, 02 Jan 2027 15:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Nottingham Forest x Fulham - 02/01 15:00 - DAZN 4",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Nottingham Forest x Fulham - 02/01 15:00 - DAZN 4",
+      "pubDate": "Sat, 02 Jan 2027 15:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Maia Futsal (Futsal Feminino) x Santa Luzia (Futsal Feminino) - 02/01 15:00 - Canal11",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Maia Futsal (Futsal Feminino) x Santa Luzia (Futsal Feminino) - 02/01 15:00 - Canal11",
+      "pubDate": "Sat, 02 Jan 2027 15:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Levante x Valencia CF - 02/01 15:15 - DAZN 3",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Levante x Valencia CF - 02/01 15:15 - DAZN 3",
+      "pubDate": "Sat, 02 Jan 2027 15:15:00",
+      "guid": ""
+    },
+    {
+      "title": "Brest x Marseille - 02/01 16:00 - SportTV 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Brest x Marseille - 02/01 16:00 - SportTV 2",
+      "pubDate": "Sat, 02 Jan 2027 16:00:00",
       "guid": ""
     }
   ]

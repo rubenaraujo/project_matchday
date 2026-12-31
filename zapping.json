@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T23:32:28+00:00",
+  "generated": "2026-12-31T01:35:00+00:00",
   "items": [
     {
       "title": "Chicago Bulls (Basket) x Boston Celtics (Basket) - 31/12 01:00 - SportTV 1",
@@ -198,13 +198,6 @@
       "guid": ""
     },
     {
-      "title": "Atlético CP (Futsal Feminino) x GD Árvore (Futsal Feminino) - 02/01 17:00 - C11 Stream",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Atlético CP (Futsal Feminino) x GD Árvore (Futsal Feminino) - 02/01 17:00 - C11 Stream",
-      "pubDate": "Sat, 02 Jan 2027 17:00:00",
-      "guid": ""
-    },
-    {
       "title": "Bournemouth x Aston Villa - 02/01 17:30 - DAZN 1",
       "link": "http://www.zerozero.pt/zapping",
       "description": "Bournemouth x Aston Villa - 02/01 17:30 - DAZN 1",
@@ -307,6 +300,34 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Rangers x Celtic - 03/01 12:00 - SportTV 4",
       "pubDate": "Sun, 03 Jan 2027 12:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Villarreal CF x Sevilla FC - 03/01 13:00 - DAZN 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Villarreal CF x Sevilla FC - 03/01 13:00 - DAZN 2",
+      "pubDate": "Sun, 03 Jan 2027 13:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Atlético CP x Belenenses - 03/01 14:00 - Canal11",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Atlético CP x Belenenses - 03/01 14:00 - Canal11",
+      "pubDate": "Sun, 03 Jan 2027 14:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Le Mans x Lyon - 03/01 14:00 - SportTV 3",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Le Mans x Lyon - 03/01 14:00 - SportTV 3",
+      "pubDate": "Sun, 03 Jan 2027 14:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Udinese x Atalanta - 03/01 14:00 - SportTV 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Udinese x Atalanta - 03/01 14:00 - SportTV 2",
+      "pubDate": "Sun, 03 Jan 2027 14:00:00",
       "guid": ""
     }
   ]

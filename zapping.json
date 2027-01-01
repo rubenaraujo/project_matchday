@@ -1,46 +1,11 @@
 {
-  "generated": "2027-01-01T15:42:25+00:00",
+  "generated": "2027-01-01T22:03:44+00:00",
   "items": [
-    {
-      "title": "Neom SC x Al-Ahli Jeddah - 01/01 14:00 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Neom SC x Al-Ahli Jeddah - 01/01 14:00 - SportTV 1",
-      "pubDate": "Fri, 01 Jan 2027 14:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Wrexham x Bolton Wanderers - 01/01 15:00 - SportTV 3",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Wrexham x Bolton Wanderers - 01/01 15:00 - SportTV 3",
-      "pubDate": "Fri, 01 Jan 2027 15:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Al-Nassr x Al-Hilal - 01/01 16:30 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Al-Nassr x Al-Hilal - 01/01 16:30 - SportTV 1",
-      "pubDate": "Fri, 01 Jan 2027 16:30:00",
-      "guid": ""
-    },
-    {
-      "title": "Burnley x Sheffield United - 01/01 17:30 - SportTV 2",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Burnley x Sheffield United - 01/01 17:30 - SportTV 2",
-      "pubDate": "Fri, 01 Jan 2027 17:30:00",
-      "guid": ""
-    },
     {
       "title": "Nashville Predators (Hóquei no Gelo  Seniores) x Florida Panthers (Hóquei no Gelo  Seniores) - 01/01 19:00 - SportTV 1",
       "link": "http://www.zerozero.pt/zapping",
       "description": "Nashville Predators (Hóquei no Gelo  Seniores) x Florida Panthers (Hóquei no Gelo  Seniores) - 01/01 19:00 - SportTV 1",
       "pubDate": "Fri, 01 Jan 2027 19:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Leeds United x Everton - 01/01 20:00 - DAZN 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Leeds United x Everton - 01/01 20:00 - DAZN 1",
-      "pubDate": "Fri, 01 Jan 2027 20:00:00",
       "guid": ""
     },
     {
@@ -321,6 +286,41 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Vianense x Varzim - 03/01 15:00 - C11 Stream",
       "pubDate": "Sun, 03 Jan 2027 15:00:00",
+      "guid": ""
+    },
+    {
+      "title": "S. João Ver x Paços de Ferreira - 03/01 15:00 - C11 Stream",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "S. João Ver x Paços de Ferreira - 03/01 15:00 - C11 Stream",
+      "pubDate": "Sun, 03 Jan 2027 15:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Vitória Sernache x Caldas SC - 03/01 15:00 - C11 Stream",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Vitória Sernache x Caldas SC - 03/01 15:00 - C11 Stream",
+      "pubDate": "Sun, 03 Jan 2027 15:00:00",
+      "guid": ""
+    },
+    {
+      "title": "São Mamede (Voleibol) x Benfica (Voleibol) - 03/01 15:00 - SportTV 4",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "São Mamede (Voleibol) x Benfica (Voleibol) - 03/01 15:00 - SportTV 4",
+      "pubDate": "Sun, 03 Jan 2027 15:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Benfica (Futsal  Jun.A S19) x Burinhosa (Futsal  Jun.A S19) - 03/01 15:00 - BTv",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Benfica (Futsal  Jun.A S19) x Burinhosa (Futsal  Jun.A S19) - 03/01 15:00 - BTv",
+      "pubDate": "Sun, 03 Jan 2027 15:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Real Madrid x Getafe CF - 03/01 15:15 - DAZN 2",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Real Madrid x Getafe CF - 03/01 15:15 - DAZN 2",
+      "pubDate": "Sun, 03 Jan 2027 15:15:00",
       "guid": ""
     }
   ]

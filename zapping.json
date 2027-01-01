@@ -1,13 +1,6 @@
 {
-  "generated": "2026-12-31T23:22:50+00:00",
+  "generated": "2027-01-01T06:23:52+00:00",
   "items": [
-    {
-      "title": "Cincinnati Bengals (Fut. Americano) x Baltimore Ravens (Fut. Americano) - 01/01 01:15 - DAZN 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Cincinnati Bengals (Fut. Americano) x Baltimore Ravens (Fut. Americano) - 01/01 01:15 - DAZN 1",
-      "pubDate": "Fri, 01 Jan 2027 01:15:00",
-      "guid": ""
-    },
     {
       "title": "Millwall x Wolverhampton - 01/01 12:30 - SportTV 3",
       "link": "http://www.zerozero.pt/zapping",
@@ -328,6 +321,13 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Chelsea x Newcastle - 03/01 14:00 - DAZN 1",
       "pubDate": "Sun, 03 Jan 2027 14:00:00",
+      "guid": ""
+    },
+    {
+      "title": "Vianense x Varzim - 03/01 15:00 - C11 Stream",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Vianense x Varzim - 03/01 15:00 - C11 Stream",
+      "pubDate": "Sun, 03 Jan 2027 15:00:00",
       "guid": ""
     }
   ]

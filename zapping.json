@@ -1,20 +1,6 @@
 {
-  "generated": "2027-01-01T22:03:44+00:00",
+  "generated": "2027-01-02T03:15:58+00:00",
   "items": [
-    {
-      "title": "Nashville Predators (Hóquei no Gelo  Seniores) x Florida Panthers (Hóquei no Gelo  Seniores) - 01/01 19:00 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Nashville Predators (Hóquei no Gelo  Seniores) x Florida Panthers (Hóquei no Gelo  Seniores) - 01/01 19:00 - SportTV 1",
-      "pubDate": "Fri, 01 Jan 2027 19:00:00",
-      "guid": ""
-    },
-    {
-      "title": "Washington Wizards (Basket) x San Antonio Spurs (Basket) - 01/01 22:00 - SportTV 1",
-      "link": "http://www.zerozero.pt/zapping",
-      "description": "Washington Wizards (Basket) x San Antonio Spurs (Basket) - 01/01 22:00 - SportTV 1",
-      "pubDate": "Fri, 01 Jan 2027 22:00:00",
-      "guid": ""
-    },
     {
       "title": "FC Famalicão (Futsal) x Rio Ave (Futsal) - 02/01 11:00 - Canal11",
       "link": "http://www.zerozero.pt/zapping",
@@ -321,6 +307,27 @@
       "link": "http://www.zerozero.pt/zapping",
       "description": "Real Madrid x Getafe CF - 03/01 15:15 - DAZN 2",
       "pubDate": "Sun, 03 Jan 2027 15:15:00",
+      "guid": ""
+    },
+    {
+      "title": "FC Porto (B) x Torreense - 03/01 15:30 - PortoCanal",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "FC Porto (B) x Torreense - 03/01 15:30 - PortoCanal",
+      "pubDate": "Sun, 03 Jan 2027 15:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Moreirense x Académico - 03/01 15:30 - V+",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Moreirense x Académico - 03/01 15:30 - V+",
+      "pubDate": "Sun, 03 Jan 2027 15:30:00",
+      "guid": ""
+    },
+    {
+      "title": "Farense x Académica OAF - 03/01 15:30 - SportTV 1",
+      "link": "http://www.zerozero.pt/zapping",
+      "description": "Farense x Académica OAF - 03/01 15:30 - SportTV 1",
+      "pubDate": "Sun, 03 Jan 2027 15:30:00",
       "guid": ""
     }
   ]
